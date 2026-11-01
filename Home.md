@@ -23,7 +23,7 @@ The repair corrects Marketplace version ordering after stable 0.12.1 became newe
 - [Troubleshooting](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Troubleshooting): sign-in, missing preview controls, submission errors, and recovery.
 - [Release Notes](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Release-Notes): what changed and what is still pending.
 
-The public extension identity is **DavidFarris.skill-builder**. Use the [official Marketplace listing](https://marketplace.visualstudio.com/items?itemName=DavidFarris.skill-builder).
+Install **SkillJetty by DAF-TECH** from the [official Marketplace listing](https://marketplace.visualstudio.com/items?itemName=DavidFarris.skill-builder).
 
 Catalog and isolated-fixture verification do not establish which version is installed on any particular computer or human acceptance in your environment. Check the version and selected channel in VS Code.
 

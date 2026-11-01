@@ -4,7 +4,7 @@
 
 At **20:47:11 UTC**, VS Code's channel-action logic using the fresh public catalog enabled **Switch to Pre-Release Version** for an isolated stable-installed fixture and **Switch to Release Version** for an isolated preview-installed fixture. The catalog identifies 0.13.1 as the latest preview and keeps 0.12.1 as stable. These are automated fixture checks, not observed actions on home or work computers.
 
-Both channels use the same public identity, **DavidFarris.skill-builder**, and the same [Marketplace listing](https://marketplace.visualstudio.com/items?itemName=DavidFarris.skill-builder). A preview is not a separate product listing.
+Both channels are versions of **SkillJetty by DAF-TECH** on the same [Marketplace listing](https://marketplace.visualstudio.com/items?itemName=DavidFarris.skill-builder). A preview is not a separate product listing.
 
 ## Why the preview option disappeared
 
