@@ -15,7 +15,7 @@ Delivery status recorded **November 1, 2026**. This page distinguishes shipped s
 
 Fixes false **“Commit contents differ from the reviewed release”** rejection when unchanged files move while a selected version is replaced. Literal changed paths are compared consistently before and after the commit. Integrity, outside-path and reviewed-content protections remain.
 
-Source: [stable hotfix commit 95c7c81](https://github.com/Mr-GraphnStaff/Skill-builder/commit/95c7c81).
+Published artifact source: [stable hotfix commit 8c7682d](https://github.com/Mr-GraphnStaff/Skill-builder/commit/8c7682ddbeeab7a23d16f03c9c21f745e6ab3ecc). The later [delivery receipt 95c7c81](https://github.com/Mr-GraphnStaff/Skill-builder/commit/95c7c81) records delivery documentation; it is not the artifact's source commit.
 
 ## Stable 0.12.0 — November 1, 2026
 
