@@ -4,8 +4,8 @@ SkillJetty by DAF-TECH helps you create, edit, check, package and share portable
 
 ## Release status — November 1, 2026
 
-- **Stable: 0.12.1.** Includes the fix for a false commit-content mismatch when replacing a version moves unchanged files.
-- **Public pre-release: 0.13.1 is published and Marketplace-validated.** Its gear consolidates the work-folder and preview repository settings, with a read-only workbench summary and explicit Command Palette actions. Stable is unchanged.
+- **Stable: 0.12.2.** Includes the fix for a false commit-content mismatch when replacing a version moves unchanged files.
+- **Public pre-release: 0.13.2 is published and Marketplace-validated.** Its gear consolidates the work-folder and preview repository settings, with a read-only workbench summary and explicit Command Palette actions. The new versions correct public branding; their runtime matches stable 0.12.1 and preview 0.13.1 respectively.
 
 The public package matched the reviewed artifact and the listing's **AI** category was verified. Both VS Code channel-switch actions were enabled using fresh catalog data and isolated installed fixtures. This does not establish which version is installed on your computer.
 

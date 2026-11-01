@@ -1,5 +1,7 @@
 # Troubleshooting
 
+Version note: the preview settings guidance below also applies to **0.13.2**, whose runtime matches 0.13.1. Stable **0.12.2** retains 0.12.1 behavior. The new packages correct public branding; they do not change skill contents, repository identity or setup.
+
 ## Preview 0.13.1: settings, actions and preserved drafts
 
 These notes apply to **preview 0.13.1**, not stable 0.12.1 or older preview 0.13.0. Check your installed version before looking for the new fields or commands.
@@ -43,6 +45,8 @@ Use **Check PRs** if an earlier upload may already have succeeded. Avoid repeate
 See [Release Channels](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Release-Channels). Stable 0.12.1 overtook preview 0.11.13 in version ordering. Preview 0.13.0 repaired that ordering, and 0.13.1 is the current validated public preview. Refresh the extension details and check your installed version/profile if the option is still missing. This is independent of your GitHub login and skill repository contents.
 
 ### A publishing job timed out, but the version later appeared
+
+For the branding-only 0.12.2/0.13.2 update, the stable job was canceled during its catalog wait after the upload bytes were verified; the preview uploaded once and its catalog wait timed out. Read-only checks at **22:17:23 UTC on November 1** confirmed both validated public versions and exact matching packages. Both switch actions were enabled in isolated fixtures. There was no replacement upload. See [Release Notes](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Release-Notes) for the package digests and public branding verification.
 
 Upload completion and Marketplace catalog validation are separate stages. For 0.13.1, the single upload completed at 20:40:35 UTC on November 1; the publishing job's catalog wait timed out at 20:45:45 UTC. Read-only verification at 20:47:04 UTC confirmed the validated latest pre-release, matching public package bytes, retained stable version and AI category. The timeout did not require uploading the same version again. This describes release delivery, not installation on your computer.
 

@@ -1,5 +1,7 @@
 # Set up SkillJetty inside VS Code with Ctrl+Shift+P
 
+Version note: **preview 0.13.2** has the same eight commands as 0.13.1 below. **Stable 0.12.2** keeps the older stable setup described for 0.12.1. The branding-only updates do not change command titles or behavior.
+
 **Version matters:** the native commands below belong to **preview 0.13.1**. Stable **0.12.1** and older preview **0.13.0** use the older workbench repository controls in sections D–F later on this page. The gear → Extension Settings remains the recommended configuration route; the Command Palette runs explicit actions.
 
 ## Preview 0.13.1: native commands

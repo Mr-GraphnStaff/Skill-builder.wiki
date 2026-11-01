@@ -1,8 +1,10 @@
 # Release channels
 
-**Status verified November 1, 2026:** stable **0.12.1** remains the production release. Public preview **0.13.1 is published and Marketplace-validated**, with its latest-preview flag and the retained stable version checked. Its settings/gear consolidation applies only to preview. Channel-switch verification uses isolated fixtures; it does not establish the version installed on your computer. Preview 0.13.0 was the preceding delivery.
+**Current versions — November 1, 2026:** stable **0.12.2** and public preview **0.13.2** are branding-only follow-ups to 0.12.1 and 0.13.1. Their runtime is unchanged. The preview gear setup remains preview-only; stable retains its prior setup. Check your installed version separately in VS Code.
 
-At **20:47:11 UTC**, VS Code's channel-action logic using the fresh public catalog enabled **Switch to Pre-Release Version** for an isolated stable-installed fixture and **Switch to Release Version** for an isolated preview-installed fixture. The catalog identifies 0.13.1 as the latest preview and keeps 0.12.1 as stable. These are automated fixture checks, not observed actions on home or work computers.
+**Public catalog verified at 22:17:23 UTC:** 0.12.2 is validated stable without the pre-release flag; 0.13.2 is the validated latest pre-release. Both downloaded packages matched their reviewed artifacts. At **22:17:13 UTC**, fresh-catalog checks using VS Code's actual channel-action logic enabled **Switch to Pre-Release Version** for an isolated stable fixture and **Switch to Release Version** for an isolated preview fixture. This does not prove either version is installed on your computer.
+
+**Previous delivery check:** at **20:47:11 UTC**, VS Code's channel-action logic using the then-fresh public catalog enabled **Switch to Pre-Release Version** for an isolated stable-installed fixture and **Switch to Release Version** for an isolated preview-installed fixture. That check covered preview 0.13.1 and stable 0.12.1. It is historical automated fixture evidence, not observed actions on home or work computers or acceptance of the newer branding packages.
 
 Both channels are versions of **SkillJetty by DAF-TECH** on the same [Marketplace listing](https://marketplace.visualstudio.com/items?itemName=DavidFarris.skill-builder). A preview is not a separate product listing.
 

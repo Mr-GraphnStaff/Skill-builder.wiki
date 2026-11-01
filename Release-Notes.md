@@ -1,5 +1,26 @@
 # Release notes
 
+## Stable 0.12.2 and public preview 0.13.2 — November 1, 2026 — branding correction
+
+The new stable and preview packages correct public copy to **SkillJetty by DAF-TECH**. The personal brand is **SeñorFarris** (ñ, no space); product branding uses **DAF-TECH**. Technical publisher identifiers, Marketplace links, settings and command names remain compatible.
+
+These are documentation/branding-only package updates. Independent byte comparisons confirmed every runtime file matches stable 0.12.1 and preview 0.13.1 respectively. No settings, draft or repository data are migrated. Preview 0.13.2 retains the gear setup and eight commands introduced in 0.13.1; stable 0.12.2 retains its four-field setup and separate workbench repository controls.
+
+Build **982** passed **335 tests** for [stable source 792c7ba](https://github.com/Mr-GraphnStaff/Skill-builder/commit/792c7ba557c9a007a85c7a6a2c6393d5ab265ad8). Build **981** passed **359 tests** for [preview source 3967ab5](https://github.com/Mr-GraphnStaff/Skill-builder/commit/3967ab50570c49e0c966f3907d5b27fd185c7ea6). These checks do not establish installation or human acceptance on your computer.
+
+**Public delivery verified November 1 at 22:17:23 UTC:** stable **0.12.2** is validated without the pre-release flag, and **0.13.2** is the validated latest public preview. Both public ZIPs and payloads match their reviewed artifacts. The category is **AI**, the publisher display is **SeñorFarris**, and both versions' public description pages use **SkillJetty by DAF-TECH**. Independent checks also retrieved both versions' public description, changelog and license: the changelogs preserve the ñ in SeñorFarris and the licenses credit DAF-TECH.
+
+| Package | Verified public SHA-256 |
+|---|---|
+| Stable 0.12.2 | `79a0fd82a1aab3ce8a01f6426fc9955653315222811ff7d8752ced8aa88fe596` |
+| Preview 0.13.2 | `bc023313b47d0796d09a603366ba2b9d38a39abcdecc602837e06066b6d3f7db` |
+
+Both VS Code channel-switch actions were enabled in isolated installed fixtures using fresh public catalog data at **22:17:13 UTC**. These automated checks do not establish installation on home/work computers or observed human GUI acceptance.
+
+**Delivery-job limitation:** the stable job was canceled after its uploaded bytes had been verified, while it was waiting for catalog validation, to free the CI agent. The preview uploaded once and its catalog wait timed out. The final read-only checks above confirmed both validated releases; neither outcome required another upload. A job's final status alone therefore does not describe the final public delivery state.
+
+The entries below preserve the earlier releases and their original verification evidence.
+
 ## Public preview 0.13.1 — November 1, 2026 — settings in the gear
 
 Public preview **0.13.1** is published and Marketplace-validated. Stable stays **0.12.1**. Check your installed version separately in VS Code.
@@ -16,7 +37,7 @@ Public preview **0.13.1** is published and Marketplace-validated. Stable stays *
 
 **Channel-switch check at 20:47:11 UTC:** VS Code's actual channel-action logic, using the fresh public catalog and isolated stable/preview installed fixtures, enabled both **Switch to Pre-Release Version** and **Switch to Release Version**. This is scoped test evidence, not an observed GUI action or installed-state claim for your computer.
 
-The following entries record earlier deliveries. Preview **0.13.0** remains release history, while **0.13.1** is the current public preview above.
+The following entries record earlier deliveries. Preview **0.13.0** and **0.13.1** remain release history; the latest branding follow-up is described at the top of this page.
 
 ## Public preview 0.13.0 — November 1, 2026
 

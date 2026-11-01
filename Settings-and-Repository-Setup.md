@@ -1,5 +1,7 @@
 # Settings and repository setup
 
+Version note: **preview 0.13.2** retains the gear setup introduced in 0.13.1; **stable 0.12.2** retains the four-field/workbench setup of 0.12.1. These branding-only updates do not change settings, commands or data layout.
+
 ## Choose the instructions for your version
 
 **Current preview 0.13.1** uses the gear-based setup described first. Stable **0.12.1** and older preview **0.13.0** use the four-field screen and separate workbench repository setup described later on this page. Check your installed version and [Release Channels](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Release-Channels) before choosing the instructions.
