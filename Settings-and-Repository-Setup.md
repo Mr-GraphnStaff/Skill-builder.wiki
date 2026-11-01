@@ -1,5 +1,7 @@
 # Settings and repository setup
 
+Applies to published stable **0.12.1** and public preview **0.13.0**.
+
 Start with the **four fields shown by the extension's gear → Extension Settings**. This page explains what to leave in each box, where the paths lead, and the separate repository choices that come afterward. Read [Concepts and Folders](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Concepts-and-Folders) if Git, remote, branch or PR are unfamiliar terms.
 
 ## Open the same four-field settings screen
@@ -58,6 +60,11 @@ All paths below are fictional examples. “Effective work folder” means the lo
 
 The second row uses a **relative path**: resolve it from the folder opened in VS Code. The third uses an **absolute path**: it already identifies the destination completely. A filled Project Root box selects work data in that location; it does not move old data there.
 
+![Diagram: an empty or filled Project Root chooses work data; local Git repository selection is separate.](https://raw.githubusercontent.com/wiki/Mr-GraphnStaff/Skill-builder/images/project-root.png)
+
+<details>
+<summary>Alternative Mermaid version</summary>
+
 ```mermaid
 flowchart LR
     S["Project Root box empty"] --> O["Use the first opened VS Code folder"]
@@ -68,6 +75,8 @@ flowchart LR
     C --> P
     R["Local Git repository selection"] --> W["Separate workbench repository settings"]
 ```
+
+</details>
 
 **Text alternative:** Project Root controls the editing-work location. Empty starts with the first opened folder; a filled path chooses another work location. Stable uses that folder, while preview isolates its work below it. The local Git sharing repository is a separate workbench choice.
 
@@ -89,6 +98,11 @@ Choose these fictional locations, or your own equivalents:
 | Local sharing repository | `C:/AI-Work/Skills-Repository` | You choose an existing matching Git root, or an empty clone destination. |
 | Registered remote | `https://github.com/example/skills.git` | You connect the actual GitHub repository you own or can contribute to. This URL is only an example. |
 
+![Diagram: editing settings select work data, while repository settings select the local Git root and remote sharing destination.](https://raw.githubusercontent.com/wiki/Mr-GraphnStaff/Skill-builder/images/settings-and-sharing.png)
+
+<details>
+<summary>Alternative Mermaid version</summary>
+
 ```mermaid
 flowchart TB
     V["Folder opened in VS Code"] -->|"projectRoot empty: use opened folder"| W["Effective stable work folder"]
@@ -100,6 +114,8 @@ flowchart TB
     L -->|"Reuse Git data; do not edit this checkout"| U
     U -->|"Fetch and submit the reviewed version"| R
 ```
+
+</details>
 
 **Text alternative:** the opened VS Code folder and optional `projectRoot` determine where SkillJetty stores editing work. Repository settings separately pair a GitHub address with a local Git root. Upload connects the saved version to that sharing destination; choosing a repository does not relocate the editable draft.
 
@@ -227,6 +243,11 @@ Preview:  C:/AI-Work/SkillJetty-Work/.skilljetty-prerelease/
 
 The preview normalizes an already-selected preview root instead of appending the suffix twice. A nested selection under old preview/private control storage is normalized to the preview boundary. Stable refuses preview/private roots rather than adopting their contents. Neither channel automatically migrates work data to the other.
 
+![Diagram: stable and preview each keep their own drafts, releases and private connection records.](https://raw.githubusercontent.com/wiki/Mr-GraphnStaff/Skill-builder/images/stable-and-preview.png)
+
+<details>
+<summary>Alternative Mermaid version</summary>
+
 ```mermaid
 flowchart TD
     B["Chosen base: SkillJetty-Work"] --> S["Stable work data directly inside base"]
@@ -234,6 +255,8 @@ flowchart TD
     S --> SD["Stable drafts, releases and connection"]
     P --> PD["Preview drafts, releases and connection"]
 ```
+
+</details>
 
 **Text alternative:** stable uses the chosen base itself; preview uses its `.skilljetty-prerelease` child. Each effective root has its own draft/release/private connection data. The same setting name does not imply the data are shared or copied.
 

@@ -115,6 +115,11 @@ To use the `.skill` package route, choose the `.skill` file itself. The original
 
 ## 5. How a submission travels
 
+![Diagram: save locally, reuse local Git data, fetch remote state, copy and verify the version, push and create a PR; update the local repository later by explicit pull.](https://raw.githubusercontent.com/wiki/Mr-GraphnStaff/Skill-builder/images/submission-sequence.png)
+
+<details>
+<summary>Alternative Mermaid version</summary>
+
 ```mermaid
 sequenceDiagram
     participant D as Editable draft in work folder
@@ -132,7 +137,14 @@ sequenceDiagram
     G->>L: Later explicit Git pull updates the local repository
 ```
 
+</details>
+
 **Text alternative:** a saved version is prepared in the work folder. Upload uses a separate temporary copy, reusing local Git data when available, fetching the current remote and checking the chosen version before pushing it. The temporary copy is not a new permanent work folder you must manage. The configured local repository's visible files are preserved. A later explicit pull updates that local copy after remote changes.
+
+![Diagram: draft, check, local version, review branch, PR, review decision, explicit merge, then guarded branch cleanup.](https://raw.githubusercontent.com/wiki/Mr-GraphnStaff/Skill-builder/images/release-lifecycle.png)
+
+<details>
+<summary>Alternative Mermaid version</summary>
 
 ```mermaid
 flowchart LR
@@ -144,6 +156,8 @@ flowchart LR
     A --> M["Explicit merge allowed by repository rules"]
     M --> B["Delete only the unchanged merged submission branch"]
 ```
+
+</details>
 
 **Text alternative:** draft → check → local version → upload → PR → review → explicit merge → guarded branch cleanup. A successful earlier arrow does not prove the later steps happened. For example, an uploaded branch can exist while PR creation still needs attention.
 

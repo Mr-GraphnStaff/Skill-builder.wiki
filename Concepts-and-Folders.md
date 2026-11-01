@@ -20,6 +20,11 @@ GitHub: https://github.com/example/skills.git
 
 We recommend separate sibling folders, as above, because editing a draft then does not make the sharing repository dirty. This is a practical arrangement, not a requirement that every user must always use two separate folders. The implications of combining them are explained in [Settings and Repository Setup](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Settings-and-Repository-Setup).
 
+![Diagram: originals are copied into work data, while local Git data supports an isolated submission to GitHub.](https://raw.githubusercontent.com/wiki/Mr-GraphnStaff/Skill-builder/images/work-and-sharing.png)
+
+<details>
+<summary>Alternative Mermaid version</summary>
+
 ```mermaid
 flowchart LR
     O["Original skill folder or package"] -->|"Open: copy into an editable draft"| W["SkillJetty work folder"]
@@ -30,6 +35,8 @@ flowchart LR
     S -->|"Push a review branch"| R
     R -->|"Explicit Git pull"| L
 ```
+
+</details>
 
 **Text alternative:** opening copies the original into your work folder. Saving creates a local version there. Uploading prepares a separate temporary submission copy, reuses Git data from the selected local repository when configured, fetches current remote information, and pushes the review branch. The separate **Git pull** action updates the selected local repository. Uploading is not the same action as pulling that local repository.
 

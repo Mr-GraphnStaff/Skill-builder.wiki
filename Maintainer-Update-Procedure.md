@@ -21,3 +21,9 @@ The wiki's own Git repository is the canonical editable source for these pages. 
 - Respect the current bug-fix-only release freeze and the owner's publication decision.
 
 When a correction is needed, explain it plainly in the release notice and retain the prior context in wiki history.
+
+## Keep the illustrated setup guide accurate
+
+When settings, buttons or folder behavior change, cross-check the four fields shown by **SkillJetty's gear → Extension Settings**, the current manifest defaults and the actual workflow. Keep **Settings and Repository Setup**, **Concepts and Folders**, **Repository Layout** and the optional **Command Palette Walkthrough** consistent. A proposed interface is not the published interface.
+
+The six diagram pictures are generated from their pages' Mermaid blocks by `images/render_diagrams.py` in this wiki repository. Maintainers can regenerate them with `python images/render_diagrams.py` after installing the standard `matplotlib` plotting library in their authoring environment. The renderer keeps layout positions separately; update those positions when changing the set of diagram nodes. Compare the resulting PNG pictures, Mermaid relationships and text alternatives, then verify the actual images on GitHub. The static pictures keep the guide usable when GitHub's interactive Mermaid renderer is unavailable.
