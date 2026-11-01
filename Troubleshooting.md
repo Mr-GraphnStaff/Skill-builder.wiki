@@ -12,13 +12,13 @@ Use **Check PRs** if an earlier upload may already have succeeded. Avoid repeate
 
 ## The pre-release switch is missing
 
-See [Release Channels](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Release-Channels). Stable 0.12.1 overtook preview 0.11.13 in version ordering. Preview 0.13.0 is the repair in progress. This is independent of your GitHub login and skill repository contents.
+See [Release Channels](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Release-Channels). Stable 0.12.1 overtook preview 0.11.13 in version ordering. Preview 0.13.0 is now published and Marketplace-validated; both switch actions were verified enabled in isolated VS Code fixtures. Refresh the extension details and check your installed version/profile if the option is still missing. This is independent of your GitHub login and skill repository contents.
 
 ## “Commit contents differ from the reviewed release”
 
 Stable **0.12.1** fixes a false rejection when replacing a version moves an unchanged file. Git's rename detection could describe changed paths differently before and after committing. The fix compares literal changed paths consistently, while retaining file inventories, index/commit checks and protection for unrelated files.
 
-Preview **0.13.0** includes that fix, but check [Release Notes](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Release-Notes) for its actual delivery status before assuming it is available. Preview 0.11.13 predates this repair.
+Published preview **0.13.0** also includes that fix. Check [Release Notes](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Release-Notes) and your installed version. Preview 0.11.13 predates this repair.
 
 If the error continues on a fixed version, keep the draft and receipt, check the recorded PR/upload state, and report the exact action and version. The same message can also identify a real change after review; do not bypass the integrity checks or delete repository history.
 

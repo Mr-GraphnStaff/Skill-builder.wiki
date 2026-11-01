@@ -1,6 +1,6 @@
 # Release channels
 
-**Status recorded November 1, 2026:** stable **0.12.1** is the current production release. Public preview **0.13.0 is being delivered**; its publication and channel-switch availability are not yet confirmed on this page. The previous public preview is **0.11.13**.
+**Status verified November 1, 2026:** stable **0.12.1** is the current production release. Public preview **0.13.0 is published and Marketplace-validated**. The latest preview flag and retained stable version were checked. VS Code's **Switch to Pre-Release Version** action was enabled for an isolated stable fixture, and **Switch to Release Version** was enabled for an isolated preview fixture. The previous preview was **0.11.13**.
 
 Both channels use the same public identity, **DavidFarris.skill-builder**, and the same [Marketplace listing](https://marketplace.visualstudio.com/items?itemName=DavidFarris.skill-builder). A preview is not a separate product listing.
 
@@ -8,7 +8,7 @@ Both channels use the same public identity, **DavidFarris.skill-builder**, and t
 
 Stable 0.12.1 became numerically newer than preview 0.11.13. An older preview remaining in version history did not ensure that VS Code would continue offering the intended channel switch.
 
-VS Code considers version ordering when delivering updates, including across release and pre-release channels. SkillJetty's repair uses preview 0.13.0, which is newer than stable 0.12.1. See [Microsoft's pre-release extension guidance](https://github.com/microsoft/vscode-docs/blob/main/api/working-with-extensions/publishing-extension.md#pre-release-extensions).
+VS Code considers version ordering when delivering updates, including across release and pre-release channels. SkillJetty's published repair uses preview 0.13.0, which is newer than stable 0.12.1. See [Microsoft's pre-release extension guidance](https://github.com/microsoft/vscode-docs/blob/main/api/working-with-extensions/publishing-extension.md#pre-release-extensions).
 
 This was a release-numbering and delivery mistake. It does not by itself indicate damaged skill files, a corrupted Git repository, or a GitHub authentication failure.
 
@@ -16,7 +16,7 @@ This was a release-numbering and delivery mistake. It does not by itself indicat
 
 Open the SkillJetty extension details in VS Code. Check the displayed version and the selected release/pre-release state. Use **Switch to Pre-Release Version** or **Switch to Release Version** when VS Code offers it. Reload when VS Code requests it.
 
-If the preview switch is absent during the current repair, consult this page's status and [Release Notes](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Release-Notes). Refresh the extension details after the repaired preview is confirmed available. Do not delete your work folder or reinstall repeatedly to work around version ordering.
+If the preview switch is absent, refresh the extension details and compare your installed version with this page's status and [Release Notes](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Release-Notes). Report persistent differences with your VS Code version and selected profile. Do not delete your work folder or reinstall repeatedly to work around version ordering.
 
 Stable and preview work data remain separate. SkillJetty does not automatically migrate your drafts, repository choice or local-UAT data between channels. Check the selected work folder and repository settings after changing channels. Keep your own backups before deliberately moving work.
 
