@@ -32,3 +32,7 @@ Fixed Activity carrying history across unrelated skill workflows. A new skill st
 This preview predates the moved-file comparison hotfix. After stable 0.12.1 became newer, leaving 0.11.13 in Marketplace history was insufficient for the intended channel-switch experience. Published preview 0.13.0 repairs that mistake.
 
 For older implementation history, see the [source changelog](https://github.com/Mr-GraphnStaff/Skill-builder/blob/main/CHANGELOG.md). For current channel selection, see [Release Channels](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Release-Channels).
+
+## Marketplace category correction — prepared, not published
+
+SkillJetty is an AI skill-authoring tool. The source metadata for both channels is prepared to use the **AI** category. The already published packages and current listing categories have not been changed by that preparation. The inspected Marketplace management interface offers package upload for updates, with no category-only editor. No additional package was uploaded for this correction; delivery awaits the next authorized package update.
