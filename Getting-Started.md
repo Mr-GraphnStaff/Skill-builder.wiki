@@ -1,26 +1,52 @@
-# Getting started with SkillJetty
+# Getting started: your work folder is not your sharing repository
 
 Install **SkillJetty — Agent Skills Studio** by DavidFarris from the [official Marketplace listing](https://marketplace.visualstudio.com/items?itemName=DavidFarris.skill-builder). Check [Release Channels](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Release-Channels) before selecting the public preview.
 
+Begin with **Extensions → SkillJetty's gear → Extension Settings**. The [four-field settings walkthrough](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Settings-and-Repository-Setup#open-the-same-four-field-settings-screen) shows exactly what to enter or leave empty in **Claude Code Skills Directory**, **Dist Directory**, **Project Root** and **Skills Directory**, and explains User versus Workspace settings. The field prefix **Skill Builder:** belongs to SkillJetty's existing setting names.
+
+If you prefer keyboard navigation, the [optional Ctrl+Shift+P walkthrough](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Command-Palette-Walkthrough) gives exact Command Palette entries and the workbench buttons that follow. No terminal commands are needed for these walkthroughs.
+
+## Make these two choices separately
+
+Use these fictional sibling folders, or your own equivalents:
+
+```text
+C:/AI-Work/
+├── SkillJetty-Work/       Editable drafts, local versions and recovery
+└── Skills-Repository/    Local Git copy used to share through GitHub
+```
+
+Open **SkillJetty-Work** in VS Code. Stable uses it directly when `skillBuilder.projectRoot` is empty. Preview uses its `.skilljetty-prerelease` child. Later, in repository settings, select **Skills-Repository** as **Local project**. Selecting that sharing repository does not move your drafts into it.
+
+For this starting example, leave the settings screen's **Project Root** and **Claude Code Skills Directory** boxes empty, leave **Skills Directory** as `skills` and **Dist Directory** as `dist`, then select the Git repository through the workbench. If VS Code is open on a different folder, set Project Root to the intended work folder; do not put the sharing repository there just to connect GitHub.
+
+The work folder does not have to be a Git repository. The sharing repository does need Git metadata and a matching remote. Keeping them separate avoids ordinary draft edits interfering with repository pulls. [Concepts and Folders](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Concepts-and-Folders) defines the terminology; [Repository Layout](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Repository-Layout) shows exactly where each file belongs.
+
 ## Make a local skill
 
-1. Open your intended work folder in VS Code, then open SkillJetty from its activity icon or run **SkillJetty: Open Workbench**.
+1. Press **Ctrl+Shift+P**, run **File: Open Folder…**, and choose the work folder. Then press **Ctrl+Shift+P** again and run **SkillJetty: Open Workbench**. (On macOS, use Cmd+Shift+P.)
 2. Create a skill or open an existing `.skill` package or skill folder. Use **Load skills** to show saved work when needed.
 3. Edit `SKILL.md` and any supporting text files. Existing nested folders and binary files are preserved; binary files are not editable as text.
 4. Run the **Sanity check**. It checks the skill's structure and file identity. It does not run an AI model, prove compatibility with an application, or replace a security scanner.
-5. Review the sharing summary and version notes. Choose **Save package** to keep the result on your computer.
+5. Choose **Continue to submission**, then review the sharing summary and version notes. Choose **Save package on this computer** to keep the result local.
 
 Repository setup is optional for local creation, editing and packaging. Your extension version and your skill's version are separate numbers.
 
 ## Share through GitHub
 
-1. Connect the intended skills repository in **Repository & GitHub settings** and select its actual local project folder.
-2. Sign in with the GitHub account that has access to that repository. Git access and VS Code's GitHub session must both work.
-3. Review the file summary and version notes, then choose **Upload & create PR**. An optional reviewer request sends a notification to that reviewer.
-4. Read the receipt. An upload creates or updates a review branch; a PR is a separate recorded result.
-5. Review the PR. Approval alone does not merge it. Use **Merge PR and delete branch** only when that exact submission is ready and your repository rules permit it.
+1. Open **Repository & GitHub settings**, fill in **Repository address (required)** and choose **Connect repository**. Confirm **Registered remote** shows the intended destination.
+2. Choose **Choose local project folder…**, then select the actual local Git root, for example `C:/AI-Work/Skills-Repository`. It contains its own `.git` directory; do not select `.git` itself. An empty destination can be initialized by **Git pull**. A nonempty non-Git folder is preserved.
+3. Use **Verify local and remote** to inspect state without downloading changes. Use **Git pull** to update the local repository when appropriate. These are workbench buttons, not separate SkillJetty Command Palette commands.
+4. Use **Connect GitHub account** when needed for the VS Code-managed PR session. Git upload access and this API session must both work; choosing an account does not prove every access path works.
+5. Review the draft's file summary and version notes, then choose **Upload & create PR**. An optional reviewer request sends a notification to that reviewer.
+6. Read the receipt. An upload creates or updates a review branch; a PR is a separate recorded result.
+7. Review the PR. Approval alone does not merge it. Use **Merge PR and delete branch** only when that exact submission is ready and your repository rules permit it.
 
 The repository stores a folder for each skill/version containing its `.skill` package, source snapshot, version notes and integrity manifest. Imported original package bytes are also preserved where applicable. Replacing a chosen version keeps recovery/history rather than silently discarding the earlier contents.
+
+For an already published example version, **Open skill from project…** should select `Skills-Repository/meeting-notes/1.0.0/source/meeting-notes`, the folder containing `SKILL.md` directly. Do not select the repository root or the `1.0.0` bundle folder. The [layout diagrams](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Repository-Layout) show the difference.
+
+See [Settings and Repository Setup](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Settings-and-Repository-Setup) before changing a directory setting: the legacy `skillsDirectory` and `distDirectory` settings do not relocate the current guided draft and release folders.
 
 ## Follow progress and recover work
 

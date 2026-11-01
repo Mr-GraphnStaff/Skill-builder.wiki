@@ -11,7 +11,12 @@ The repair corrects Marketplace version ordering after stable 0.12.1 became newe
 
 ## Find your next step
 
+- [Start with the four Extension Settings fields](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Settings-and-Repository-Setup#open-the-same-four-field-settings-screen): **SkillJetty's gear → Extension Settings**, what to leave empty, what `skills` and `dist` mean, User versus Workspace, and where the separate Git repository is selected.
+- [Concepts and Folders](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Concepts-and-Folders): understand the difference between your work folder, local Git repository and GitHub destination.
 - [Getting Started](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Getting-Started): create or open a skill, check it, save a package, and submit it for review.
+- [Settings and Repository Setup](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Settings-and-Repository-Setup): every declared setting, defaults, path examples, Verify versus Pull, and safe ignore guidance.
+- [Repository Layout](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Repository-Layout): annotated folder trees and diagrams from original input through draft, release, upload and PR.
+- [Optional Ctrl+Shift+P examples](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Command-Palette-Walkthrough): exact VS Code commands, settings JSON and the workbench buttons that follow.
 - [Release Channels](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Release-Channels): choose stable or preview and understand the current channel repair.
 - [Troubleshooting](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Troubleshooting): sign-in, missing preview controls, submission errors, and recovery.
 - [Release Notes](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Release-Notes): what changed and what is still pending.

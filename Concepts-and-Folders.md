@@ -1,0 +1,80 @@
+# Concepts and folders: what goes where?
+
+SkillJetty has two different jobs: **help you edit a skill on your computer**, and **help you submit a saved version to a repository for review**. The folders for those jobs do not have to be the same folder.
+
+The examples below are fictional. You can choose different names and locations. Use them to understand the relationships, not as folders that must already exist.
+
+## Start with this example
+
+```text
+C:/AI-Work/
+├── SkillJetty-Work/       Your editable work, local packages and recovery records
+├── Skills-Repository/    The local Git copy of the repository you share through
+└── Original-Skills/      Optional original folders/packages you import
+
+GitHub: https://github.com/example/skills.git
+        The online repository connected to Skills-Repository
+```
+
+**You choose the work folder and the sharing repository separately.** Choosing `Skills-Repository` in repository settings does not move your drafts out of `SkillJetty-Work`. Changing the work folder does not automatically reconnect the sharing repository used by the old work folder.
+
+We recommend separate sibling folders, as above, because editing a draft then does not make the sharing repository dirty. This is a practical arrangement, not a requirement that every user must always use two separate folders. The implications of combining them are explained in [Settings and Repository Setup](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Settings-and-Repository-Setup).
+
+```mermaid
+flowchart LR
+    O["Original skill folder or package"] -->|"Open: copy into an editable draft"| W["SkillJetty work folder"]
+    W -->|"Save package: stays on this computer"| P["Saved local version"]
+    P -->|"Upload and create PR"| S["Temporary isolated submission copy"]
+    L["Local Git Skills repository"] -->|"Reuse downloaded Git data"| S
+    R["GitHub repository"] -->|"Fetch current destination information"| S
+    S -->|"Push a review branch"| R
+    R -->|"Explicit Git pull"| L
+```
+
+**Text alternative:** opening copies the original into your work folder. Saving creates a local version there. Uploading prepares a separate temporary submission copy, reuses Git data from the selected local repository when configured, fetches current remote information, and pushes the review branch. The separate **Git pull** action updates the selected local repository. Uploading is not the same action as pulling that local repository.
+
+## The terms, in everyday language
+
+| Term | Meaning in this guide | Example |
+|---|---|---|
+| **VS Code workspace** | The folder, or group of folders, opened in VS Code. It gives the extension a starting location and a place for project-specific settings. | Open `C:/AI-Work/SkillJetty-Work` in VS Code. |
+| **Work folder** | The folder SkillJetty uses for its own editable drafts, saved releases and recovery records. It can be the opened folder or a separately chosen folder. | `C:/AI-Work/SkillJetty-Work` in stable. |
+| **Draft** | The editable copy you are currently improving. A draft is not an uploaded release. | `skills/meeting-notes/SKILL.md` inside the work folder. |
+| **Skill** | Instructions plus optional supporting files intended for an AI application. `SKILL.md` is the skill's main file. | A `meeting-notes` folder containing `SKILL.md`, references and assets. |
+| **Source** | The unpacked files that make up a skill. “Source” here can include Markdown, images or other assets, not just program code. | `SKILL.md` and `references/format.md`. |
+| **Package** | One `.skill` archive containing the skill files, suitable for saving or transferring as one file. | `meeting-notes-1.0.0.skill`. |
+| **Release / version** | A saved snapshot with a version number, package, source copy, version notes and integrity information. | Skill version `1.0.0`. This is different from extension version `0.12.1`. |
+| **Git** | The program that records file snapshots and their history. It runs locally; GitHub is a separate service. | Git records the files in `Skills-Repository`. |
+| **Local repository** | A Git repository on your computer, including its files and its own `.git` directory. | `C:/AI-Work/Skills-Repository`. |
+| **Repository root** | The top folder of that local Git repository. It contains `.git`; it is not the `.git` folder itself. | Select `Skills-Repository`, not `Skills-Repository/.git`. |
+| **Remote repository** | The repository reached over a network, usually on GitHub for the guided PR workflow. | `https://github.com/example/skills.git`. |
+| **origin** | Git's usual saved name for the remote address. SkillJetty checks that this address matches the repository registered in the workbench. | `origin` points to the example GitHub URL. |
+| **Commit** | A recorded Git snapshot, identified by a hash. A commit identifies the exact revision being submitted or reviewed. | A PR refers to the uploaded commit, not just a folder name. |
+| **Branch** | A named line of commits. SkillJetty uploads to a review branch so the submission can be considered before it changes the default branch. | A submission branch such as `skills/meeting-notes/1.0.0`. |
+| **Default branch** | The repository's normal starting branch. GitHub repositories commonly use `main`, but the name can differ. SkillJetty detects it. | `main` is an example, not a required value to type. |
+| **Pull** | Download incoming commits and update the local repository when it can be advanced safely. | **Git pull** updates `Skills-Repository`. |
+| **PR / pull request** | A GitHub request to review and merge changes from the uploaded branch into the default branch. Opening a PR does not merge it. | **Upload & create PR** prepares a submission for review. |
+| **Merge** | Accepting the submitted changes into the target branch. Approval and merge are separate outcomes. | **Merge PR and delete branch**, when you choose it and repository rules permit it. |
+| **Dirty repository** | A local repository whose working files differ from the recorded state, or that has additional files the safety check needs you to resolve. | An edited tracked file, or an ignored non-control draft folder. |
+
+## Three choices that are easy to confuse
+
+### 1. “Which folder does SkillJetty use for my work?”
+
+This is the **work folder**. The **Choose workspace folder** action and `skillBuilder.projectRoot` relate to this choice. It contains local drafts and saved release snapshots. It does not need to be a Git repository.
+
+### 2. “Which repository will receive my submission?”
+
+This is the **registered remote**. You connect its address in **Repository & GitHub settings**. Connecting detects the remote's default branch. It does not upload your skill or move files.
+
+### 3. “Where is that repository's local Git copy?”
+
+This is **Local project**, selected with **Choose local project folder…** or **Change local folder…**. It must be the actual local Git root with its own `.git` directory, or an empty destination that **Git pull** can initialize by cloning the registered remote. This selection is separate from the work folder and from the four VS Code settings.
+
+## What happens to my original files?
+
+Opening an external skill folder copies its files into the managed draft area. Opening an external `.skill` package creates an editable draft and preserves the imported archive bytes. The original external input is not moved into the work folder or edited in place by that import.
+
+After a successful submission, an unchanged **managed draft** can leave the active list and be archived recoverably. Newer unsent edits are retained. If you deliberately open the exact managed draft folder already under the work folder's `skills` directory, that is the managed copy itself, not a separate external original.
+
+See [Repository Layout](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Repository-Layout) to locate each copy, and [Settings and Repository Setup](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Settings-and-Repository-Setup) for a complete setup walkthrough.

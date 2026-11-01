@@ -2,6 +2,20 @@
 
 Start by noting the SkillJetty version and channel shown in VS Code, the action you chose, and the exact visible error. Keep the draft and any upload receipt while investigating.
 
+## I am not sure which folder or setting to choose
+
+Start with **SkillJetty's gear → Extension Settings** and the [four-field walkthrough](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Settings-and-Repository-Setup#open-the-same-four-field-settings-screen), then the [folder concepts](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Concepts-and-Folders). Your **work folder** holds editable drafts and local versions. **Local project** in repository settings selects the sharing repository's Git root. The two are independent; changing one does not move data into the other. The [Ctrl+Shift+P guide](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Command-Palette-Walkthrough) is an optional keyboard route, not a substitute for explaining the fields.
+
+The four VS Code settings are explained individually in [Settings and Repository Setup](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Settings-and-Repository-Setup). In particular, `skillsDirectory` and `distDirectory` are legacy-integration settings; they do not move guided drafts out of `skills` or guided release bundles out of `releases` under the effective work root.
+
+## Folder selection reports that SKILL.md is missing
+
+Choose the folder containing the skill's own `SKILL.md` directly. In the published example, this is `Skills-Repository/meeting-notes/1.0.0/source/meeting-notes`, not `Skills-Repository` and not `meeting-notes/1.0.0`. The version directory contains the complete release bundle, while its nested source directory contains the skill itself. See the [annotated layout diagrams](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Repository-Layout).
+
+## I added .gitignore, but Git pull still refuses local files
+
+Ignored does not mean disposable. SkillJetty's pull checks ignored non-control files as well as ordinary local changes, so ignoring a draft `skills` or `releases` folder does not make a combined editing/sharing repository safe to overwrite. Preserve the files and resolve the repository state deliberately. Separate sibling work and sharing folders avoid this conflict without deleting your drafts. See the [ignore-file guidance](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Settings-and-Repository-Setup#git-ignore-files-useful-but-not-a-cure-for-a-dirty-repository).
+
 ## GitHub sign-in or repository access fails
 
 A GitHub sign-in, session or permission error is not by itself evidence of corrupted skill files or a damaged repository.
