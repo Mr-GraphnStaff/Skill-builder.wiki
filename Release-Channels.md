@@ -1,5 +1,7 @@
 # Release channels
 
+**Identifier migration remains unfinished.** The branding-copy updates below do not change VS Code's visible technical Identifier. Stable and preview remain on the existing listing; no new listing, transfer or automatic migration has been completed. Channel verification below concerns the current listing, not acceptance of a future identity migration.
+
 **Current versions — November 1, 2026:** stable **0.12.2** and public preview **0.13.2** are branding-only follow-ups to 0.12.1 and 0.13.1. Their runtime is unchanged. The preview gear setup remains preview-only; stable retains its prior setup. Check your installed version separately in VS Code.
 
 **Public catalog verified at 22:17:23 UTC:** 0.12.2 is validated stable without the pre-release flag; 0.13.2 is the validated latest pre-release. Both downloaded packages matched their reviewed artifacts. At **22:17:13 UTC**, fresh-catalog checks using VS Code's actual channel-action logic enabled **Switch to Pre-Release Version** for an isolated stable fixture and **Switch to Release Version** for an isolated preview fixture. This does not prove either version is installed on your computer.

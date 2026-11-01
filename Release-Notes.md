@@ -2,6 +2,8 @@
 
 ## Stable 0.12.2 and public preview 0.13.2 — November 1, 2026 — branding correction
 
+**Scope correction:** these releases fix public promotional copy, not the visible technical **Identifier**. That field still uses the legacy publisher identifier. The broader identifier migration is unfinished; no listing rename/transfer or automatic user migration has occurred. Existing releases and updates remain on the existing listing while a supported migration path is investigated.
+
 The new stable and preview packages correct public copy to **SkillJetty by DAF-TECH**. The personal brand is **SeñorFarris** (ñ, no space); product branding uses **DAF-TECH**. Technical publisher identifiers, Marketplace links, settings and command names remain compatible.
 
 These are documentation/branding-only package updates. Independent byte comparisons confirmed every runtime file matches stable 0.12.1 and preview 0.13.1 respectively. No settings, draft or repository data are migrated. Preview 0.13.2 retains the gear setup and eight commands introduced in 0.13.1; stable 0.12.2 retains its four-field setup and separate workbench repository controls.

@@ -1,5 +1,11 @@
 # Troubleshooting
 
+## The Identifier still shows the legacy publisher
+
+Stable **0.12.2** and preview **0.13.2** correct the public description, changelog and license branding. The publisher display name is **SeñorFarris** and product copy uses **SkillJetty by DAF-TECH**. Those changes do **not** change the technical **Identifier** shown in VS Code extension details, which still contains the legacy publisher identifier. The requested identifier correction is therefore **not fully fixed**.
+
+A supported migration path is still being investigated. No identifier rename, existing-listing transfer, replacement listing or automatic user migration has been completed. Changing a local package's publisher field alone is not a verified migration of installed users, history or release channels. Existing published versions remain available through the existing listing; do not uninstall or delete work in an attempt to repair the field. This wiki will distinguish any approved migration from the branding-copy fixes already delivered.
+
 Version note: the preview settings guidance below also applies to **0.13.2**, whose runtime matches 0.13.1. Stable **0.12.2** retains 0.12.1 behavior. The new packages correct public branding; they do not change skill contents, repository identity or setup.
 
 ## Preview 0.13.1: settings, actions and preserved drafts
