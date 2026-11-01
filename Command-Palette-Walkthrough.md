@@ -1,8 +1,8 @@
 # Set up SkillJetty inside VS Code with Ctrl+Shift+P
 
-**Version matters:** the new native commands below belong to the **pending preview 0.13.1 candidate**. Stable **0.12.1** and published preview **0.13.0** still use the older workbench repository controls in sections D–F later on this page. The gear → Extension Settings remains the recommended configuration route; the Command Palette runs explicit actions.
+**Version matters:** the native commands below belong to **preview 0.13.1**. Stable **0.12.1** and older preview **0.13.0** use the older workbench repository controls in sections D–F later on this page. The gear → Extension Settings remains the recommended configuration route; the Command Palette runs explicit actions.
 
-## Preview 0.13.1 candidate: native commands
+## Preview 0.13.1: native commands
 
 Press **Ctrl+Shift+P** (macOS **Cmd+Shift+P**) and type the exact title:
 
@@ -20,7 +20,7 @@ Press **Ctrl+Shift+P** (macOS **Cmd+Shift+P**) and type the exact title:
 ### Worked example without terminal commands
 
 1. Run VS Code's **File: Open Folder…** and choose `C:/AI-Work/SkillJetty-Work`. The dialog's **New folder** control can create it.
-2. Run **SkillJetty: Open Settings**, choose **Workspace**, leave Project Root blank, and enter your real repository URL plus `C:/AI-Work/Skills-Repository` as the local path. See the [six-setting walkthrough](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Settings-and-Repository-Setup#preview-0131-candidate-configure-once-with-the-gear). These are fictional example folders.
+2. Run **SkillJetty: Open Settings**, choose **Workspace**, leave Project Root blank, and enter your real repository URL plus `C:/AI-Work/Skills-Repository` as the local path. See the [six-setting walkthrough](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Settings-and-Repository-Setup#preview-0131-configure-once-with-the-gear). These are fictional example folders.
 3. Run **SkillJetty: Open Workbench** and check the read-only setup summary. Saving settings has not cloned, pulled, signed in or uploaded anything.
 4. Run **SkillJetty: Connect GitHub Account** if needed, then **SkillJetty: Verify Skills Repository** for an existing checkout or **SkillJetty: Pull Skills Repository** for an empty clone destination. Git upload credentials and VS Code's API session can differ.
 5. Run **SkillJetty: Open Skill from Repository**. In the versioned example below, select `Skills-Repository/meeting-notes/1.0.0/source/meeting-notes`, whose immediate child is `SKILL.md`. Do not choose the repository root as the skill source.
@@ -153,7 +153,7 @@ Press **Ctrl+Shift+P**, then select:
 
 This opens the local output log. It does not publish, upload a package, or change repository settings. Stable deliberately hides the workbench log button while retaining this palette command. Review any information before sharing it with support.
 
-These and **SkillJetty: Open Workbench** are the current public SkillJetty Command Palette entries. Do not look for invented palette commands for **Git pull**, **Connect repository**, **Choose local project folder…** or **Upload & create PR**; use their workbench controls.
+These and **SkillJetty: Open Workbench** are the public entries in stable 0.12.1 and older preview 0.13.0. Preview 0.13.1 adds the native commands listed at the top of this page. **Upload & create PR** remains a reviewed workbench action rather than a Palette command.
 
 ## Optional: open an existing draft file directly
 

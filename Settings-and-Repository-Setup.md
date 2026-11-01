@@ -2,9 +2,9 @@
 
 ## Choose the instructions for your version
 
-**Published versions:** stable **0.12.1** and preview **0.13.0** use the four-field screen and separate workbench repository setup described later on this page. **Preview 0.13.1 is a pending candidate**, not yet a confirmed Marketplace delivery. Its new gear-based setup is described first so you can see what changes; check [Release Channels](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Release-Channels) before following it.
+**Current preview 0.13.1** uses the gear-based setup described first. Stable **0.12.1** and older preview **0.13.0** use the four-field screen and separate workbench repository setup described later on this page. Check your installed version and [Release Channels](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Release-Channels) before choosing the instructions.
 
-## Preview 0.13.1 candidate: configure once with the gear
+## Preview 0.13.1: configure once with the gear
 
 Your **work folder** stores editable drafts and local versions. Your **local Git repository** is the separate sharing copy with its own `.git` directory. Your **repository URL** identifies its remote destination, usually on GitHub. The new settings screen brings these choices together; they are still three different things.
 
@@ -43,7 +43,7 @@ Use unquoted text in the Settings UI boxes. This equivalent **JSON** example use
 Merge these properties into the existing outer JSON object; keep unrelated settings. The work folder in this example is `C:/AI-Work/SkillJetty-Work`, because that is the folder opened in VS Code. The local Git root is its sibling. Setting the local path does not create or clone the repository.
 
 ```text
-Extension Settings — preview 0.13.1 candidate
+Extension Settings — preview 0.13.1
   Project Root                  [empty: use opened work folder]
   Prerelease: Repository Url     [https://github.com/example/skills.git]
   Prerelease: Local Repository Path [C:/AI-Work/Skills-Repository]
@@ -59,7 +59,7 @@ Submission screen: review destination, then Upload & create PR
 
 ### Saving settings is not a Git action
 
-Saving a value does **not** sign in, verify a remote, clone, pull, create a repository, push, create a PR or move existing data. To act, use the explicit [Command Palette commands](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Command-Palette-Walkthrough#preview-0131-candidate-native-commands). Verify reads the chosen repository state; Pull explicitly downloads and updates the selected local copy. Upload still starts from the reviewed submission screen.
+Saving a value does **not** sign in, verify a remote, clone, pull, create a repository, push, create a PR or move existing data. To act, use the explicit [Command Palette commands](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Command-Palette-Walkthrough#preview-0131-native-commands). Verify reads the chosen repository state; Pull explicitly downloads and updates the selected local copy. Upload still starts from the reviewed submission screen.
 
 Verify, Pull and Open Skill from Repository require a local path. Upload can work without one by preparing an isolated temporary checkout. A nonempty local folder must be the correct Git root with a matching remote; choosing an unrelated folder fails rather than falling back to another repository.
 
@@ -256,7 +256,7 @@ After another submission is merged on GitHub, use **Git pull** to bring that cha
 
 ## The four declared VS Code settings
 
-These are the four keys currently exposed by SkillJetty. Stable and preview share the public extension identity and setting names; they are not separate per-channel keys. Prefer **Workspace** settings for folder-specific choices. VS Code User settings can supply inherited values; a different profile/workspace can keep those choices separate.
+These are the four keys exposed by stable 0.12.1 and older preview 0.13.0. Those four keys share their names across channels; preview 0.13.1 additionally has the two preview-specific repository keys described above. Prefer **Workspace** settings for project-specific choices. VS Code User settings can supply inherited values; a different profile/workspace can keep those choices separate.
 
 ### `skillBuilder.projectRoot` — optional work-folder choice
 
@@ -292,7 +292,7 @@ Stable's relative/absolute/empty/whitespace behavior matches the legacy `skillsD
 
 A relative value resolves under the effective work folder. An absolute value selects that location. This particular setting supports `~` and `~/...` home-folder expansion, unlike the other path settings.
 
-The current public Command Palette contributions are **SkillJetty: Open Workbench** and, in stable, **SkillJetty: Show Performance Log**; preview labels the latter **SkillJetty (Pre-release): Show Performance Log**. The older sync command is not exposed there as a current guided action. Setting this value does not run a sync, install a skill, or make the guided Upload button deploy it to Claude Code. Leave it empty unless you deliberately use the older integration and understand that separate action.
+Stable 0.12.1 and older preview 0.13.0 expose **SkillJetty: Open Workbench** and, in stable, **SkillJetty: Show Performance Log**; preview labels the latter **SkillJetty (Pre-release): Show Performance Log**. Preview 0.13.1 adds the native commands listed in the linked walkthrough. The older sync command is not exposed there as a guided action. Setting this value does not run a sync, install a skill, or make the guided Upload button deploy it to Claude Code. Leave it empty unless you deliberately use the older integration and understand that separate action.
 
 This is an external legacy sync destination. Preview's containment rules for `skillsDirectory` and `distDirectory` do not confine it to the preview work folder. Only the explicit older sync action writes to that target; selecting the preview channel or editing this setting does not perform a sync.
 

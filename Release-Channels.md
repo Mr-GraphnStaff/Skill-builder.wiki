@@ -1,8 +1,8 @@
 # Release channels
 
-**Next preview candidate: 0.13.1 is pending verification/publication.** Its settings/gear consolidation applies only to preview. Stable remains 0.12.1; the last confirmed public preview below remains 0.13.0 until a newer catalog entry is validated. Do not infer installation on your computer from this candidate notice.
+**Status verified November 1, 2026:** stable **0.12.1** remains the production release. Public preview **0.13.1 is published and Marketplace-validated**, with its latest-preview flag and the retained stable version checked. Its settings/gear consolidation applies only to preview. Channel-switch verification uses isolated fixtures; it does not establish the version installed on your computer. Preview 0.13.0 was the preceding delivery.
 
-**Status verified November 1, 2026:** stable **0.12.1** is the current production release. Public preview **0.13.0 is published and Marketplace-validated**. The latest preview flag and retained stable version were checked. VS Code's **Switch to Pre-Release Version** action was enabled for an isolated stable fixture, and **Switch to Release Version** was enabled for an isolated preview fixture. The previous preview was **0.11.13**.
+At **20:47:11 UTC**, VS Code's channel-action logic using the fresh public catalog enabled **Switch to Pre-Release Version** for an isolated stable-installed fixture and **Switch to Release Version** for an isolated preview-installed fixture. The catalog identifies 0.13.1 as the latest preview and keeps 0.12.1 as stable. These are automated fixture checks, not observed actions on home or work computers.
 
 Both channels use the same public identity, **DavidFarris.skill-builder**, and the same [Marketplace listing](https://marketplace.visualstudio.com/items?itemName=DavidFarris.skill-builder). A preview is not a separate product listing.
 

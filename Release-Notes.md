@@ -1,18 +1,22 @@
 # Release notes
 
-## Pending preview 0.13.1 — settings in the gear
+## Public preview 0.13.1 — November 1, 2026 — settings in the gear
 
-This is a candidate notice, **not a delivery confirmation**. Stable stays **0.12.1** and the last confirmed public preview is **0.13.0**.
+Public preview **0.13.1** is published and Marketplace-validated. Stable stays **0.12.1**. Check your installed version separately in VS Code.
 
 - Work-folder, preview repository URL and local repository path are configured through VS Code Extension Settings; the workbench shows a compact read-only summary and a gear instead of duplicate setup forms.
 - Two preview-specific repository settings preserve existing saved associations when unset; explicit empty URL disconnects sharing, and explicit empty local path disables local reuse. Settings saving performs no network action or automatic data move.
 - Explicit Palette commands handle sign-in, verification, pull, repository-skill opening and repository creation. Creating a repository does not select it automatically.
 - Changed configuration requires a fresh sharing summary and is checked again before remote writes. An active draft retains its original work folder until you save and reopen the workbench.
-- Candidate packaging selects the **AI** Marketplace category. A source/package choice does not establish the current public listing's metadata; readback remains pending.
+- The public Marketplace listing's **AI** category was verified after publication. This changes the extension's listing category, not the contents of your skills or a claim that Sanity check runs an AI model.
 
-See [Settings and Repository Setup](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Settings-and-Repository-Setup) for the version-specific walkthrough. Build, catalog, channel-switch and installed-state evidence will be recorded after verification.
+**Build evidence:** Azure run **978** passed **359 tests**. The reviewed package came from [source ac197a4](https://github.com/Mr-GraphnStaff/Skill-builder/commit/ac197a4e9effad0ba30b883c6ed01f0193150f6f), with SHA-256 `d92b56660c400cb2c5e226100a5b45ae8b3659d9c8cc6fc3e09642b552801bd4`. Fresh isolated native activation and settings/preservation checks passed. These are scoped automated checks, not user acceptance or proof of installation on home/work computers. See [Settings and Repository Setup](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Settings-and-Repository-Setup) for the version-specific walkthrough.
 
-Delivery status verified **November 1, 2026**. Stable **0.12.1** and public preview **0.13.0** are available. Check the installed version separately in VS Code.
+**Public delivery verified November 1 at 20:47:04 UTC:** Marketplace reports 0.13.1 as the validated latest pre-release and retains stable 0.12.1. The downloaded public ZIP and its payload matched the reviewed artifact above, and the public category is AI. The single upload completed at 20:40:35 UTC; its initial catalog wait timed out at 20:45:45 UTC before the read-only follow-up confirmed validation. No second upload was needed.
+
+**Channel-switch check at 20:47:11 UTC:** VS Code's actual channel-action logic, using the fresh public catalog and isolated stable/preview installed fixtures, enabled both **Switch to Pre-Release Version** and **Switch to Release Version**. This is scoped test evidence, not an observed GUI action or installed-state claim for your computer.
+
+The following entries record earlier deliveries. Preview **0.13.0** remains release history, while **0.13.1** is the current public preview above.
 
 ## Public preview 0.13.0 — November 1, 2026
 

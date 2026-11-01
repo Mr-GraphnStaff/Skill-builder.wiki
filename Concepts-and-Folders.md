@@ -1,6 +1,6 @@
 # Concepts and folders: what goes where?
 
-The folder relationships below stay the same in the pending preview 0.13.1 candidate. Its repository choices move from workbench forms into Extension Settings; stable 0.12.1 and published preview 0.13.0 retain the older controls. Use the [version-specific setup guide](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Settings-and-Repository-Setup) for the correct screen.
+The folder relationships below stay the same in preview 0.13.1. Its repository choices move from workbench forms into Extension Settings; stable 0.12.1 and older preview 0.13.0 retain the older controls. Use the [version-specific setup guide](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Settings-and-Repository-Setup) for the correct screen.
 
 SkillJetty has two different jobs: **help you edit a skill on your computer**, and **help you submit a saved version to a repository for review**. The folders for those jobs do not have to be the same folder.
 

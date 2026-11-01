@@ -1,6 +1,6 @@
 # Repository layout: drafts, saved versions and shared files
 
-The pending preview 0.13.1 settings consolidation does not change these directory layouts or move existing data. Its repository values are configured through the gear; references to workbench repository setup describe stable 0.12.1 and published preview 0.13.0. See the [version-specific settings guide](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Settings-and-Repository-Setup).
+The preview 0.13.1 settings consolidation does not change these directory layouts or move existing data. Its repository values are configured through the gear; references to workbench repository setup describe stable 0.12.1 and published preview 0.13.0. See the [version-specific settings guide](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Settings-and-Repository-Setup).
 
 This page follows one example skill, **meeting-notes**, through its different locations. Every location has a different purpose. Directory names in the examples are fictional; the structure inside the work folder and published version follows SkillJetty's current guided workflow.
 

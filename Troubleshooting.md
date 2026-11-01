@@ -1,8 +1,8 @@
 # Troubleshooting
 
-## Pending preview 0.13.1: settings, actions and preserved drafts
+## Preview 0.13.1: settings, actions and preserved drafts
 
-These notes apply to the **pending 0.13.1 candidate**, not stable 0.12.1 or the last confirmed public preview 0.13.0. Check your installed version before looking for the new fields or commands.
+These notes apply to **preview 0.13.1**, not stable 0.12.1 or older preview 0.13.0. Check your installed version before looking for the new fields or commands.
 
 - **Where did the repository forms go?** Use the workbench gear or **SkillJetty: Open Settings**. The new workbench setup summary displays choices; the two preview repository fields are edited in Extension Settings. Older versions still use **Repository & GitHub settings** inside the workbench.
 - **I saved a path but nothing downloaded.** This is expected. Settings describe the destination; run **SkillJetty: Pull Skills Repository** explicitly to clone or update it. Verification reads state without pulling working files.
@@ -40,7 +40,11 @@ Use **Check PRs** if an earlier upload may already have succeeded. Avoid repeate
 
 ## The pre-release switch is missing
 
-See [Release Channels](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Release-Channels). Stable 0.12.1 overtook preview 0.11.13 in version ordering. Preview 0.13.0 is now published and Marketplace-validated; both switch actions were verified enabled in isolated VS Code fixtures. Refresh the extension details and check your installed version/profile if the option is still missing. This is independent of your GitHub login and skill repository contents.
+See [Release Channels](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Release-Channels). Stable 0.12.1 overtook preview 0.11.13 in version ordering. Preview 0.13.0 repaired that ordering, and 0.13.1 is the current validated public preview. Refresh the extension details and check your installed version/profile if the option is still missing. This is independent of your GitHub login and skill repository contents.
+
+### A publishing job timed out, but the version later appeared
+
+Upload completion and Marketplace catalog validation are separate stages. For 0.13.1, the single upload completed at 20:40:35 UTC on November 1; the publishing job's catalog wait timed out at 20:45:45 UTC. Read-only verification at 20:47:04 UTC confirmed the validated latest pre-release, matching public package bytes, retained stable version and AI category. The timeout did not require uploading the same version again. This describes release delivery, not installation on your computer.
 
 ## “Commit contents differ from the reviewed release”
 
