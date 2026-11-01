@@ -1,6 +1,85 @@
 # Settings and repository setup
 
-Applies to published stable **0.12.1** and public preview **0.13.0**.
+## Choose the instructions for your version
+
+**Published versions:** stable **0.12.1** and preview **0.13.0** use the four-field screen and separate workbench repository setup described later on this page. **Preview 0.13.1 is a pending candidate**, not yet a confirmed Marketplace delivery. Its new gear-based setup is described first so you can see what changes; check [Release Channels](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Release-Channels) before following it.
+
+## Preview 0.13.1 candidate: configure once with the gear
+
+Your **work folder** stores editable drafts and local versions. Your **local Git repository** is the separate sharing copy with its own `.git` directory. Your **repository URL** identifies its remote destination, usually on GitHub. The new settings screen brings these choices together; they are still three different things.
+
+1. Open `C:/AI-Work/SkillJetty-Work` in VS Code, using your own equivalent ordinary folder.
+2. Open **Extensions → SkillJetty's gear → Extension Settings**, or the workbench's gear. Select **Workspace** for this project's choices.
+3. Leave **Project Root** blank when this is the intended work folder. Otherwise enter its explicit path. Do not enter the sharing-repository path here.
+4. In **Prerelease: Repository Url**, enter your real remote address, such as `https://github.com/example/skills.git`. Do not put credentials or a token in it.
+5. In **Prerelease: Local Repository Path**, enter the absolute sharing-folder path, such as `C:/AI-Work/Skills-Repository`. For an existing repository this is the top folder containing `.git`, not `.git` itself or a version's `source` folder.
+6. Leave the three advanced legacy fields at their defaults unless you use their older integration. They do not redirect guided drafts or `.skill` releases.
+7. Return to the workbench and read its compact setup summary. Repository fields are displayed there rather than edited in a second form.
+
+The new fields are generated from the exact keys below; VS Code's displayed capitalization can vary. Existing **Skill Builder:** prefixes remain for compatibility. There are **six declared settings**, not six setup steps you must fill in:
+
+| Exact JSON key | Default | What to enter and what it controls |
+|---|---|---|
+| `skillBuilder.projectRoot` | `""` | Work-folder base. Blank uses the first opened workspace folder. Preview keeps work below its `.skilljetty-prerelease` child. A relative value resolves from the first opened folder; an absolute value selects that base directly, with the preview child still applied. |
+| `skillBuilder.prerelease.repositoryUrl` | `""` | Preview sharing destination. An explicit empty value disconnects new sharing. An unset value can retain the existing saved association, as explained below. |
+| `skillBuilder.prerelease.localRepositoryPath` | `""` | Absolute local Git root used for Verify, Pull, repository opening and upload object reuse. Explicitly empty disables reuse; upload may instead download into a temporary checkout. |
+| `skillBuilder.skillsDirectory` | `"skills"` | Advanced legacy discovery location. It does not move guided drafts from the effective work folder's `skills` directory. |
+| `skillBuilder.distDirectory` | `"dist"` | Advanced legacy ZIP-export location. It does not move guided packages from `releases/<skill>/<version>`. |
+| `skillBuilder.claudeCodeSkillsDirectory` | `""` | Advanced older Claude Code sync destination, defaulting to `~/.claude/skills`. It is not a Git repository choice or an automatic guided install. |
+
+Use unquoted text in the Settings UI boxes. This equivalent **JSON** example uses fictional locations and an example repository, which you must replace:
+
+```json
+{
+  "skillBuilder.projectRoot": "",
+  "skillBuilder.prerelease.repositoryUrl": "https://github.com/example/skills.git",
+  "skillBuilder.prerelease.localRepositoryPath": "C:/AI-Work/Skills-Repository",
+  "skillBuilder.skillsDirectory": "skills",
+  "skillBuilder.distDirectory": "dist",
+  "skillBuilder.claudeCodeSkillsDirectory": ""
+}
+```
+
+Merge these properties into the existing outer JSON object; keep unrelated settings. The work folder in this example is `C:/AI-Work/SkillJetty-Work`, because that is the folder opened in VS Code. The local Git root is its sibling. Setting the local path does not create or clone the repository.
+
+```text
+Extension Settings — preview 0.13.1 candidate
+  Project Root                  [empty: use opened work folder]
+  Prerelease: Repository Url     [https://github.com/example/skills.git]
+  Prerelease: Local Repository Path [C:/AI-Work/Skills-Repository]
+               │ settings describe the desired setup
+               ▼
+Workbench — read-only setup summary + gear
+  Work folder / repository / local repository
+               │ choose an explicit action when ready
+               ▼
+Command Palette: Verify / Pull / Open Skill from Repository
+Submission screen: review destination, then Upload & create PR
+```
+
+### Saving settings is not a Git action
+
+Saving a value does **not** sign in, verify a remote, clone, pull, create a repository, push, create a PR or move existing data. To act, use the explicit [Command Palette commands](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Command-Palette-Walkthrough#preview-0131-candidate-native-commands). Verify reads the chosen repository state; Pull explicitly downloads and updates the selected local copy. Upload still starts from the reviewed submission screen.
+
+Verify, Pull and Open Skill from Repository require a local path. Upload can work without one by preparing an isolated temporary checkout. A nonempty local folder must be the correct Git root with a matching remote; choosing an unrelated folder fails rather than falling back to another repository.
+
+### Existing connections, Reset and explicit empty values
+
+The two new repository keys belong to **preview only**. Existing saved per-work-folder connections and draft data are retained. When a suitable workspace is available, preview can prefill an unset URL from that folder's saved connection. It can prefill an unset local path only when the effective URL still matches that saved connection, including when you explicitly set the same URL. Each field is checked separately. This does not move stable or preview work data, write User settings or replace deliberate values.
+
+**Unset** and **explicitly empty** differ. An unset key can use the saved association. A saved empty `repositoryUrl` deliberately disconnects sharing; it must not silently fall back to the old URL. A saved empty `localRepositoryPath` clears local reuse, while allowing upload's temporary-download route. If both fields are unset, their UI defaults can look blank while the retained association is still effective: check the workbench summary.
+
+VS Code's **Reset Setting** removes the value at the selected scope; it is not a command to erase the saved association. A User-level value may still be inherited. Resetting the URL can therefore reveal the saved association again when no other scope supplies it. To deliberately disconnect, save an explicit empty URL, for example `"skillBuilder.prerelease.repositoryUrl": ""` in Workspace JSON. A newly chosen URL does not silently inherit an old repository's local path.
+
+### Changes during editing or submission
+
+Correct settings without abandoning a local draft. Invalid repository settings block repository actions while local editing and **Save package on this computer** remain available. An invalid explicit value does not authorize sharing to the previous connection.
+
+Changing a repository destination invalidates the old sharing summary: review a fresh destination before submitting. If settings change during an action, SkillJetty checks again before remote writes and stops the outdated operation. A fetch already issued can finish; stopping before merge preserves the old checkout's working files rather than claiming no Git metadata changed.
+
+Changing **Project Root** does not retarget an active draft. Save the current draft, close and reopen the workbench to use the new root. The old work folder and data remain where they were. For a multi-folder VS Code workspace, use Workspace settings and an explicit Project Root when needed; selecting the Folder settings tab or another editor is not a reliable way to select SkillJetty's root.
+
+## Published stable 0.12.1 and preview 0.13.0: four fields plus workbench setup
 
 Start with the **four fields shown by the extension's gear → Extension Settings**. This page explains what to leave in each box, where the paths lead, and the separate repository choices that come afterward. Read [Concepts and Folders](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Concepts-and-Folders) if Git, remote, branch or PR are unfamiliar terms.
 

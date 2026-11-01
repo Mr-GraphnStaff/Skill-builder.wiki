@@ -1,5 +1,17 @@
 # Release notes
 
+## Pending preview 0.13.1 — settings in the gear
+
+This is a candidate notice, **not a delivery confirmation**. Stable stays **0.12.1** and the last confirmed public preview is **0.13.0**.
+
+- Work-folder, preview repository URL and local repository path are configured through VS Code Extension Settings; the workbench shows a compact read-only summary and a gear instead of duplicate setup forms.
+- Two preview-specific repository settings preserve existing saved associations when unset; explicit empty URL disconnects sharing, and explicit empty local path disables local reuse. Settings saving performs no network action or automatic data move.
+- Explicit Palette commands handle sign-in, verification, pull, repository-skill opening and repository creation. Creating a repository does not select it automatically.
+- Changed configuration requires a fresh sharing summary and is checked again before remote writes. An active draft retains its original work folder until you save and reopen the workbench.
+- Candidate packaging selects the **AI** Marketplace category. A source/package choice does not establish the current public listing's metadata; readback remains pending.
+
+See [Settings and Repository Setup](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Settings-and-Repository-Setup) for the version-specific walkthrough. Build, catalog, channel-switch and installed-state evidence will be recorded after verification.
+
 Delivery status verified **November 1, 2026**. Stable **0.12.1** and public preview **0.13.0** are available. Check the installed version separately in VS Code.
 
 ## Public preview 0.13.0 — November 1, 2026

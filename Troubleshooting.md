@@ -1,5 +1,19 @@
 # Troubleshooting
 
+## Pending preview 0.13.1: settings, actions and preserved drafts
+
+These notes apply to the **pending 0.13.1 candidate**, not stable 0.12.1 or the last confirmed public preview 0.13.0. Check your installed version before looking for the new fields or commands.
+
+- **Where did the repository forms go?** Use the workbench gear or **SkillJetty: Open Settings**. The new workbench setup summary displays choices; the two preview repository fields are edited in Extension Settings. Older versions still use **Repository & GitHub settings** inside the workbench.
+- **I saved a path but nothing downloaded.** This is expected. Settings describe the destination; run **SkillJetty: Pull Skills Repository** explicitly to clone or update it. Verification reads state without pulling working files.
+- **Blank URL still shows my old repository.** An unset setting can retain the old per-work-folder connection. To disconnect deliberately, save an explicit empty `skillBuilder.prerelease.repositoryUrl` in Workspace settings. Reset removes the value at that scope and can expose a User value or saved connection again.
+- **I want upload without a local checkout.** Save an explicitly empty `skillBuilder.prerelease.localRepositoryPath`; upload may use its temporary download route. Verify, Pull and Open Skill from Repository still need a local path.
+- **A bad setting blocks sharing.** Correct the explicit value; SkillJetty must not upload to the previous connection instead. Local editing and **Save package on this computer** remain available.
+- **Settings changed during a submission.** Review a fresh destination summary before retrying. A stopped fetch may have downloaded Git objects/metadata while leaving checkout HEAD and working files unchanged. Check the receipt before repeating any remote action.
+- **Project Root changed but the draft is still here.** The active draft intentionally keeps its original work folder. Save, close and reopen the workbench. No stable/preview data migration happens automatically.
+
+See the [version-specific settings guide](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Settings-and-Repository-Setup). The published-version troubleshooting below remains applicable to the older setup controls.
+
 Start by noting the SkillJetty version and channel shown in VS Code, the action you chose, and the exact visible error. Keep the draft and any upload receipt while investigating.
 
 ## I am not sure which folder or setting to choose

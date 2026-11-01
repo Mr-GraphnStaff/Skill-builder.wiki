@@ -6,12 +6,13 @@ SkillJetty by DAF-TECH helps you create, edit, check, package and share portable
 
 - **Stable: 0.12.1.** Includes the fix for a false commit-content mismatch when replacing a version moves unchanged files.
 - **Public pre-release: 0.13.0 is published and Marketplace-validated.** Both channel-switch actions were verified enabled in isolated VS Code test fixtures. The previous preview was 0.11.13.
+- **Next preview candidate: 0.13.1 is pending.** Its gear consolidates the work-folder and preview repository settings, with a read-only workbench summary and explicit Command Palette actions. This is not yet a confirmed Marketplace delivery; stable is unchanged.
 
 The repair corrects Marketplace version ordering after stable 0.12.1 became newer than preview 0.11.13. This was a channel-delivery problem; it is not evidence that your skills or GitHub repository are corrupted.
 
 ## Find your next step
 
-- [Start with the four Extension Settings fields](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Settings-and-Repository-Setup#open-the-same-four-field-settings-screen): **SkillJetty's gear → Extension Settings**, what to leave empty, what `skills` and `dist` mean, User versus Workspace, and where the separate Git repository is selected.
+- [Start with Extension Settings for your version](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Settings-and-Repository-Setup): **SkillJetty's gear → Extension Settings**. Published stable 0.12.1/preview 0.13.0 have four fields and separate workbench repository setup; pending preview 0.13.1 adds the two preview repository fields here.
 - [Concepts and Folders](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Concepts-and-Folders): understand the difference between your work folder, local Git repository and GitHub destination.
 - [Getting Started](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Getting-Started): create or open a skill, check it, save a package, and submit it for review.
 - [Settings and Repository Setup](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Settings-and-Repository-Setup): every declared setting, defaults, path examples, Verify versus Pull, and safe ignore guidance.
