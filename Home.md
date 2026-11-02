@@ -6,6 +6,8 @@ SkillJetty by DAF-TECH helps you create, edit, check, package and share portable
 
 **Branding correction is incomplete:** stable 0.12.2 and preview 0.13.2 deliver the corrected public copy, but VS Code's visible technical **Identifier** still uses the legacy publisher identifier. Changing the publisher display name or README does not change that field. No identifier rename, listing transfer or automatic migration has been completed. See [the incident note](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Troubleshooting#the-identifier-still-shows-the-legacy-publisher).
 
+The **DAF-TECH** publisher has now been created, and Marketplace support has been contacted. We are waiting for Microsoft's answer about a supported transfer; its availability and preservation of updates/history are not yet confirmed. The existing listing and channels remain unchanged, and no replacement listing is being pursued while that answer is pending.
+
 - **Stable: 0.12.2.** Includes the fix for a false commit-content mismatch when replacing a version moves unchanged files.
 - **Public pre-release: 0.13.2 is published and Marketplace-validated.** Its gear consolidates the work-folder and preview repository settings, with a read-only workbench summary and explicit Command Palette actions. The new versions correct public branding; their runtime matches stable 0.12.1 and preview 0.13.1 respectively.
 
