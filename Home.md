@@ -1,5 +1,13 @@
 # SkillJetty user guide
 
+<!-- simple-skill-plugin-flow -->
+## Clearer skill and plugin workflow — November 3, 2026
+
+**Preview 0.15.3 is being repaired and verified; it is not yet public. The verified public preview remains 0.15.2, and stable remains 0.12.2.**
+
+The current instructions made plugin creation hard to discover: its choice appeared only at Submit, and optional Git settings dominated Start. A fresh local workbench could also inherit repository settings belonging to another folder. The repair puts Skill versus Plugin at Start, carries the choice through the steps, and keeps GitHub setup separate from local saving. Plugin exports from accepted existing repositories are also being repaired. No repository, draft or workbench is being adopted, moved or connected automatically.
+<!-- /simple-skill-plugin-flow -->
+
 <!-- existing-repository-recovery -->
 ## Existing repository recovery — November 3, 2026
 
@@ -22,7 +30,7 @@ A running build, installed profile entry, and public channel are separate states
 
 SkillJetty by DAF-TECH helps you create, edit, check, package and share portable Agent Skills in VS Code.
 
-## Release status — November 1, 2026
+## Earlier release status — November 1, 2026
 
 **Branding correction is incomplete:** stable 0.12.2 and preview 0.13.2 deliver the corrected public copy, but VS Code's visible technical **Identifier** still uses the legacy publisher identifier. Changing the publisher display name or README does not change that field. No identifier rename, listing transfer or automatic migration has been completed. See [the incident note](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Troubleshooting#the-identifier-still-shows-the-legacy-publisher).
 

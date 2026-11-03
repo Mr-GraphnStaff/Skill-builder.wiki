@@ -1,5 +1,13 @@
 # Release notes
 
+<!-- simple-skill-plugin-flow -->
+## Clearer skill and plugin workflow — November 3, 2026
+
+**Preview 0.15.3 is being repaired and verified; it is not yet public. The verified public preview remains 0.15.2, and stable remains 0.12.2.**
+
+The current instructions made plugin creation hard to discover: its choice appeared only at Submit, and optional Git settings dominated Start. A fresh local workbench could also inherit repository settings belonging to another folder. The repair puts Skill versus Plugin at Start, carries the choice through the steps, and keeps GitHub setup separate from local saving. Plugin exports from accepted existing repositories are also being repaired. No repository, draft or workbench is being adopted, moved or connected automatically.
+<!-- /simple-skill-plugin-flow -->
+
 <!-- existing-repository-recovery -->
 ## Existing repository recovery — November 3, 2026
 
