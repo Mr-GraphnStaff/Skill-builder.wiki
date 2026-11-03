@@ -3,9 +3,11 @@
 <!-- simple-skill-plugin-flow -->
 ## Clearer skill and plugin workflow — November 3, 2026
 
-**Preview 0.15.3 is being repaired and verified; it is not yet public. The verified public preview remains 0.15.2, and stable remains 0.12.2.**
+**Preview 0.15.3 is published and verified. Stable remains 0.12.2.** See Release Notes for the reviewed source/build and actual verification limits.
 
-The current instructions made plugin creation hard to discover: its choice appeared only at Submit, and optional Git settings dominated Start. A fresh local workbench could also inherit repository settings belonging to another folder. The repair puts Skill versus Plugin at Start, carries the choice through the steps, and keeps GitHub setup separate from local saving. Plugin exports from accepted existing repositories are also being repaired. No repository, draft or workbench is being adopted, moved or connected automatically.
+Start now offers **Create a skill** and **Build a plugin**. A skill is its instructions and supporting files; a Claude plugin is a bundle containing one or more skills. Choose the task first, open or create the skill content, check it, then review and save the chosen package. The plugin route keeps plugin output selected and shows its bundle details at review. Optional publisher details and repository locations are collapsed.
+
+Saving a skill or plugin locally does not need GitHub. Repository errors describe upload setup; they do not prevent local creation or packaging. A newly selected workbench does not acquire another folder's repository automatically. Existing accepted repositories retain their exact data boundary. Installing a saved plugin into Claude remains a separate action.
 <!-- /simple-skill-plugin-flow -->
 
 ## Build a plugin in preview 0.15.3

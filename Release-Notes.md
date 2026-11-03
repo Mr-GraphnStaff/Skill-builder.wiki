@@ -1,17 +1,50 @@
 # Release notes
 
+## Preview 0.15.3 — verified delivery, November 3, 2026
+
+Start offers **Create a skill** and **Build a plugin**. Plugin review leads to
+**Save plugin ZIP**; GitHub upload is optional. Plugin names and suggested versions
+update without interrupting typing or losing the first Save click. Local repository
+skills open without an online check. Explicit workbench selections are remembered
+for their VS Code workspace, subject to unchanged folder settings and a valid boundary.
+
+Public validation was independently observed at **20:32:48 UTC**. Preview **0.15.3**
+is the validated latest pre-release; stable remains **0.12.2**. The public VSIX exactly
+matches CI build **1002**, source `77a9453da3da096870ea5b10c3a9eaae0c6be3e3`,
+SHA-256 `b42064865bbab93825b31e6d7b3c8d749c200e9b388aaa1b3a9661b665b7eced`.
+Its original upload succeeded once; build 1002 remains failed because catalog
+validation exceeded its deadline. Read-only reconciliation **1003 succeeded**
+without another build or upload.
+
+CI: 470 tests passed, zero failed, one Windows-only case skipped on Linux.
+Production dependency audit found zero vulnerabilities; packaging tools reported
+six moderate findings and passed the configured gate. Independent exact-artifact
+security review passed. Scripted native Windows checks passed 35 transitions and
+three first-save plugin ZIPs; eight browser integration cases passed against the
+exact installed artifact. All 196 installed payload files matched. Both channel
+switch actions passed the bounded runtime/catalog check.
+
+The Default profile was updated from the official gallery to 0.15.3, preserving
+its pre-release and pin preferences; its open window was not reloaded. These
+checks do not establish human GUI, screen-reader, live GitHub sign-in/upload, or
+Claude/Gemini application acceptance. Existing user repositories and drafts were
+not moved, reset, pulled or migrated. See [Getting Started](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Getting-Started)
+for the short plugin workflow.
+
 <!-- simple-skill-plugin-flow -->
 ## Clearer skill and plugin workflow — November 3, 2026
 
-**Preview 0.15.3 is being repaired and verified; it is not yet public. The verified public preview remains 0.15.2, and stable remains 0.12.2.**
+**Preview 0.15.3 is published and verified. Stable remains 0.12.2.** See Release Notes for the reviewed source/build and actual verification limits.
 
-The current instructions made plugin creation hard to discover: its choice appeared only at Submit, and optional Git settings dominated Start. A fresh local workbench could also inherit repository settings belonging to another folder. The repair puts Skill versus Plugin at Start, carries the choice through the steps, and keeps GitHub setup separate from local saving. Plugin exports from accepted existing repositories are also being repaired. No repository, draft or workbench is being adopted, moved or connected automatically.
+Start now offers **Create a skill** and **Build a plugin**. A skill is its instructions and supporting files; a Claude plugin is a bundle containing one or more skills. Choose the task first, open or create the skill content, check it, then review and save the chosen package. The plugin route keeps plugin output selected and shows its bundle details at review. Optional publisher details and repository locations are collapsed.
+
+Saving a skill or plugin locally does not need GitHub. Repository errors describe upload setup; they do not prevent local creation or packaging. A newly selected workbench does not acquire another folder's repository automatically. Existing accepted repositories retain their exact data boundary. Installing a saved plugin into Claude remains a separate action.
 <!-- /simple-skill-plugin-flow -->
 
 <!-- existing-repository-recovery -->
 ## Existing repository recovery — November 3, 2026
 
-**Public pre-release 0.15.2 is published and verified. Stable remains 0.12.2.** The public catalog flags and downloaded extension payload were checked against the reviewed build. This does not establish the version loaded on every user computer.
+**Earlier preview 0.15.2 was published and verified. Stable remains 0.12.2.** The public catalog flags and downloaded extension payload were checked against the reviewed build. This does not establish the version loaded on every user computer.
 
 Preview 0.15.0 could reject an existing saved repository setup and remain on “Waiting” after folder selection. The repair restores the ordinary Create/Open → Edit → Check → Submit workflow for explicitly configured, previously connected repositories. Managed-workbench setup remains optional; existing repositories and drafts are not moved or converted.
 
