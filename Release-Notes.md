@@ -1,11 +1,47 @@
 # Release notes
 
+## Preview 0.15.4 — simple build space and Git workflow
+
+**Build space → Local repository ↔ Remote repository.** Home shows existing work,
+the editor leads directly to Build / Share, and the main connected action builds
+and uploads together. Sync repository is visible. A missing default local Git copy
+is prepared on first upload or Sync. Existing files and explicit connections are
+preserved; no folder rearrangement is required. Saved plugins reopen directly with
+their name and included skills. Required choices and next actions stay visible.
+
+Public validation was independently observed at **22:19:43 UTC on November 3**.
+Preview **0.15.4** is validated and latest; stable remains **0.12.2**. The public VSIX
+exactly matches CI **1008**, source `26f058d71f250a9808a08a9fb8f12e996199e69b`,
+SHA-256 `3cb005e6b52edf12f29a48020ea022fe2fd91ecf6af3948da924ed285260529b`.
+The upload succeeded once at 22:13:22 UTC. CI1008 retains its failed catalog-deadline
+result; independent public catalog/payload verification subsequently passed.
+Read-only reconciliation **1009 succeeded**, checking that original upload with
+publishing disabled. No second upload was requested.
+
+CI ran 491 tests: **490 passed, zero failed, one Windows-only case skipped on Linux**.
+Production audit found zero vulnerabilities; packaging tooling reported six moderate
+findings and passed the configured gate. Independent exact-artifact security review
+passed. The installed artifact passed **38 native transitions**, three binary-preserving
+plugin exports/reopens, **10 browser workflows** including narrow layouts, and **four
+backend regressions**. All **196 payload files** matched the reviewed package.
+Git cloning, commits and pushes in the backend regression use an owned local fixture
+remote; GitHub API responses are simulated. Live GitHub upload, human GUI, screen-reader
+and Claude/Gemini application acceptance remain unverified.
+
+The actual Default profile was updated from the official gallery to 0.15.4, preserving
+pre-release and pin preferences. Its open window was not reloaded. The Beta profile
+and other devices were not updated by this verification. No user skill upload, reset,
+folder migration or global Git trust change was performed.
+
+[Start here](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Getting-Started) ·
+[Connect and Sync](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Settings-and-Repository-Setup)
+
 <!-- project-experience -->
 ## Project experience — November 3, 2026
 
-Preview **0.15.4 is being redesigned and tested; it is not yet public**. The verified public preview remains **0.15.3**, and stable remains **0.12.2**.
+Preview **0.15.4 is published and verified**. Stable remains **0.12.2**. See [Release Notes](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Release-Notes) for verification and its limits.
 
-The numbered wizard, hidden next actions and folder-setup lessons are being replaced with Home → Editor → Build / Share. The connected main action will build and upload together. Existing work stays preserved. The earlier 0.15.3 interface remains in use until verified delivery.
+Home shows your work automatically. Required choices and next actions are visible. Build / Share runs the structural checks and offers build-and-upload directly for a connected repository. Existing files and connections are preserved.
 <!-- /project-experience -->
 
 ## Preview 0.15.3 — verified delivery, November 3, 2026
@@ -42,7 +78,7 @@ for the short plugin workflow.
 <!-- simple-skill-plugin-flow -->
 ## Clearer skill and plugin workflow — November 3, 2026
 
-**Preview 0.15.3 is published and verified. Stable remains 0.12.2.** See Release Notes for the reviewed source/build and actual verification limits.
+**Earlier preview 0.15.3 was published and verified. Stable remains 0.12.2.** See Release Notes for the reviewed source/build and actual verification limits.
 
 Start now offers **Create a skill** and **Build a plugin**. A skill is its instructions and supporting files; a Claude plugin is a bundle containing one or more skills. Choose the task first, open or create the skill content, check it, then review and save the chosen package. The plugin route keeps plugin output selected and shows its bundle details at review. Optional publisher details and repository locations are collapsed.
 

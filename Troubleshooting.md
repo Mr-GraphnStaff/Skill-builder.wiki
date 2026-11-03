@@ -3,15 +3,15 @@
 <!-- project-experience -->
 ## Project experience — November 3, 2026
 
-Preview **0.15.4 is being redesigned and tested; it is not yet public**. The verified public preview remains **0.15.3**, and stable remains **0.12.2**.
+Preview **0.15.4 is published and verified**. Stable remains **0.12.2**. See [Release Notes](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Release-Notes) for verification and its limits.
 
-The numbered wizard, hidden next actions and folder-setup lessons are being replaced with Home → Editor → Build / Share. The connected main action will build and upload together. Existing work stays preserved. The earlier 0.15.3 interface remains in use until verified delivery.
+Home shows your work automatically. Required choices and next actions are visible. Build / Share runs the structural checks and offers build-and-upload directly for a connected repository. Existing files and connections are preserved.
 <!-- /project-experience -->
 
 <!-- simple-skill-plugin-flow -->
 ## Clearer skill and plugin workflow — November 3, 2026
 
-**Preview 0.15.3 is published and verified. Stable remains 0.12.2.** See Release Notes for the reviewed source/build and actual verification limits.
+**Earlier preview 0.15.3 was published and verified. Stable remains 0.12.2.** See Release Notes for the reviewed source/build and actual verification limits.
 
 Start now offers **Create a skill** and **Build a plugin**. A skill is its instructions and supporting files; a Claude plugin is a bundle containing one or more skills. Choose the task first, open or create the skill content, check it, then review and save the chosen package. The plugin route keeps plugin output selected and shows its bundle details at review. Optional publisher details and repository locations are collapsed.
 
@@ -66,9 +66,11 @@ Start by noting the SkillJetty version and channel shown in VS Code, the action 
 
 ## I am not sure which folder or setting to choose
 
-Start with **SkillJetty's gear → Extension Settings** and the [four-field walkthrough](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Settings-and-Repository-Setup#open-the-same-four-field-settings-screen), then the [folder concepts](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Concepts-and-Folders). Your **work folder** holds editable drafts and local versions. **Local project** in repository settings selects the sharing repository's Git root. The two are independent; changing one does not move data into the other. The [Ctrl+Shift+P guide](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Command-Palette-Walkthrough) is an optional keyboard route, not a substitute for explaining the fields.
+Use the three parts shown in the header: **Build space**, **Local repository**, and **Remote repository**. Keep your existing connected project. For a new managed project, choose one build location; its default local Git copy is prepared by first upload or **Sync repository**. You do not need to create internal folders or run a setup command sequence. See [Connection and Sync](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Settings-and-Repository-Setup).
 
-The four VS Code settings are explained individually in [Settings and Repository Setup](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Settings-and-Repository-Setup). In particular, `skillsDirectory` and `distDirectory` are legacy-integration settings; they do not move guided drafts out of `skills` or guided release bundles out of `releases` under the effective work root.
+## Git reports dubious ownership during upload
+
+Preview 0.15.4 carries the exact existing trust for an accepted repository, including its own Git metadata, into the isolated local clone. App-created local repositories use their recorded ownership. No wildcard or global trust setting is written. Check the configured local Git root and preserve the error/receipt if an untrusted or changed repository is rejected.
 
 ## Folder selection reports that SKILL.md is missing
 
@@ -82,13 +84,13 @@ Ignored does not mean disposable. In 0.15.2, unrelated ignored files can remain 
 
 A GitHub sign-in, session or permission error is not by itself evidence of corrupted skill files or a damaged repository.
 
-Open **Repository & GitHub settings**, confirm the destination repository and selected account, and sign in again when VS Code requests it. The account must have the repository permissions needed for the action. Git upload credentials and VS Code's GitHub API session are distinct access paths; one working does not prove the other works.
+Choose **Change connection** or the settings gear, confirm the destination repository and selected account, and sign in again when VS Code requests it. The account must have the repository permissions needed for the action. Git upload credentials and VS Code's GitHub API session are distinct access paths; one working does not prove the other works.
 
 Use **Check PRs** if an earlier upload may already have succeeded. Avoid repeatedly creating submissions until the saved result has been checked. Do not post access tokens, credentials or unredacted private logs in an issue.
 
 ## The pre-release switch is missing
 
-See [Release Channels](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Release-Channels). Stable 0.12.1 overtook preview 0.11.13 in version ordering. Preview 0.13.0 repaired that ordering, and 0.13.1 is the current validated public preview. Refresh the extension details and check your installed version/profile if the option is still missing. This is independent of your GitHub login and skill repository contents.
+See [Release Channels](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Release-Channels). Stable 0.12.1 overtook preview 0.11.13 in version ordering. Preview 0.13.0 repaired that ordering, and 0.15.4 is the current validated public preview. Refresh the extension details and check your installed version/profile if the option is still missing. This is independent of your GitHub login and skill repository contents.
 
 ### A publishing job timed out, but the version later appeared
 
