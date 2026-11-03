@@ -3,7 +3,7 @@
 <!-- pre-release-0.15-status -->
 ## Pre-release status — November 3, 2026
 
-**Pre-release 0.15.0 is uploaded; Marketplace catalog validation/visibility is still pending.** The public package matches the reviewed CI988 bytes, but VS Code may still offer preview 0.13.2. Build 988 exceeded its catalog-check window; read-only reconciliation 989 checks that original artifact without uploading again. Production remains 0.12.2. The packaged README was prepared before publication; current verification status is recorded here.
+**Public pre-release 0.15.0 is published and verified.** See Release Notes for the exact build and verification evidence. Production remains on its separately verified release; check your installed version in VS Code.
 
 [Plugin exports and archiving](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Plugin-Exports-and-Archiving) explains the new workflow and its limits. Earlier dated release evidence below is retained as history.
 <!-- /pre-release-0.15-status -->

@@ -3,10 +3,51 @@
 <!-- pre-release-0.15-status -->
 ## Pre-release status — November 3, 2026
 
-**Pre-release 0.15.0 is uploaded; Marketplace catalog validation/visibility is still pending.** The public package matches the reviewed CI988 bytes, but VS Code may still offer preview 0.13.2. Build 988 exceeded its catalog-check window; read-only reconciliation 989 checks that original artifact without uploading again. Production remains 0.12.2. The packaged README was prepared before publication; current verification status is recorded here.
+**Public pre-release 0.15.0 is published and verified.** See Release Notes for the exact build and verification evidence. Production remains on its separately verified release; check your installed version in VS Code.
 
 [Plugin exports and archiving](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Plugin-Exports-and-Archiving) explains the new workflow and its limits. Earlier dated release evidence below is retained as history.
 <!-- /pre-release-0.15-status -->
+
+## Public preview 0.15.0 — November 3, 2026
+
+**Verified publicly at 16:21 UTC:** 0.15.0 is the validated latest pre-release;
+stable remains 0.12.2. Select **Switch to Pre-Release Version** on the existing
+SkillJetty listing in VS Code. These checks do not establish your installed or
+loaded version in any existing home/work profile.
+
+At Submit choose **Portable skill**, **Claude plugin**, or **Both**. Plugin
+bundles can include multiple authored skills and have an independent name,
+description and version. Member files remain unchanged. Optional Gemini App
+ZIPs include compatibility reports. Public-directory preflight reports known
+size/metadata issues; organization deployment and directory approval remain
+manual. The managed workbench confines extension-owned work, and reviewed local
+archive/restore preserves older releases with hashes and recovery receipts.
+
+Active plugin source uses the stable path `Plugins/<name>/source`. Local
+archiving protects the newest saved versions, drafts and pending uploads. It
+does not clean legacy GitHub folders or shrink an oversized active database.
+
+Build **988** packaged [source b834fda](https://github.com/Mr-GraphnStaff/Skill-builder/commit/b834fdabc4823c6a741bbf76d5a2cc72afd9454c).
+All **415 CI tests passed**, with no failures/skips. Production audit found zero
+vulnerabilities; the existing packaging-tool chain had six moderate findings and
+no high/critical findings. Independent package security review passed. Independent
+isolated installation matched **194 payload files**; the real VS Code Insiders
+Extension Host passed multi-skill Both/Gemini export and archive/restore checks.
+The generated plugin passed the official Claude CLI's strict local validation.
+
+The upload succeeded once. Build 988's catalog verification exceeded its window
+and remains failed; **read-only reconciliation 989 succeeded**, checking that
+original artifact without repeating the upload. An independent public download
+matched both the exact package bytes and installed payload. SHA-256:
+`faac47898d3e01d8920f1eb4a66a85e9c6acae6fa762c704330d94005ce3c02f`.
+
+Both channel-switch actions were enabled in isolated fixtures using the actual
+VS Code Insiders action class and fresh public latest-channel metadata. This is
+automated eligibility evidence, not observed human GUI acceptance. Human
+screen-reader/UAT, live SSO and Claude/Gemini tenant execution were not performed.
+Physical link fixtures were unavailable on the Windows P: drive; the Linux CI
+suite had no skips. The packaged README/changelog were prepared before the
+publication checks; current verified delivery status is recorded here.
 
 ## Stable 0.12.2 and public preview 0.13.2 — November 1, 2026 — branding correction
 
