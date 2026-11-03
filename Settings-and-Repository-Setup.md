@@ -3,7 +3,7 @@
 <!-- existing-repository-recovery -->
 ## Existing repository recovery — November 3, 2026
 
-**Recovery candidate 0.15.2 is undergoing verification and is not yet public.** The last catalog check found preview 0.15.0 and stable 0.12.2. A local 0.15.1 VSIX was a test candidate, not a Marketplace release.
+**Public pre-release 0.15.2 is published and verified. Stable remains 0.12.2.** The public catalog flags and downloaded extension payload were checked against the reviewed build. This does not establish the version loaded on every user computer.
 
 Preview 0.15.0 could reject an existing saved repository setup and remain on “Waiting” after folder selection. The repair restores the ordinary Create/Open → Edit → Check → Submit workflow for explicitly configured, previously connected repositories. Managed-workbench setup remains optional; existing repositories and drafts are not moved or converted.
 

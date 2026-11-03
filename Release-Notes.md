@@ -3,7 +3,7 @@
 <!-- existing-repository-recovery -->
 ## Existing repository recovery — November 3, 2026
 
-**Recovery candidate 0.15.2 is undergoing verification and is not yet public.** The last catalog check found preview 0.15.0 and stable 0.12.2. A local 0.15.1 VSIX was a test candidate, not a Marketplace release.
+**Public pre-release 0.15.2 is published and verified. Stable remains 0.12.2.** The public catalog flags and downloaded extension payload were checked against the reviewed build. This does not establish the version loaded on every user computer.
 
 Preview 0.15.0 could reject an existing saved repository setup and remain on “Waiting” after folder selection. The repair restores the ordinary Create/Open → Edit → Check → Submit workflow for explicitly configured, previously connected repositories. Managed-workbench setup remains optional; existing repositories and drafts are not moved or converted.
 
@@ -144,3 +144,10 @@ SkillJetty is an AI skill-authoring tool. The source metadata for both channels 
 
 
 The 0.15.2 pull repair permits unrelated ignored files while rejecting incoming collisions. It inspects and merges the same immutable fetched commit, preserves shared FETCH_HEAD, and aborts if the repository connection, branch or starting HEAD changes during the operation.
+
+
+### Preview 0.15.2 verification evidence
+
+Build 997 uploaded once at 18:57:23 UTC, then its Publish step failed the five-minute catalog deadline. That failed result is retained. Read-only reconciliation build **998 succeeded** against the original 997 artifact, with publishing disabled. The independent fresh catalog and exact public bytes passed verification at 19:05:19 UTC. No second upload occurred.
+
+Pipeline 12 build 997 packaged source `9dada073445b2ce4661c31a2bc61f8a2fbb7b414`; reviewed VSIX SHA-256 `143d2f98a06051c60c9ca00f244f25b54002eb0d1ebd1da83aec486ef9f8861e`. CI: 441 passed, zero failed, one Windows-only skip, with focused Windows real-Git checks covering the skipped collision behavior. Production dependency audit: zero; development packaging tools: six moderate findings and no high/critical findings. Independent package security and exact 196-file installed parity passed. Scripted native Extension Host checks covered restored existing-workspace startup plus create/import/check/save-package workers and managed defaults. A malformed QA catalog caused an earlier failed attempt; it was retained and corrected before the fresh successful run. These are automated native checks, not human GUI or screen-reader acceptance, live GitHub authentication, or an actual user-repository Pull. The public downloaded payload and latest channel flags were independently verified after the single upload.
