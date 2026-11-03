@@ -13,9 +13,9 @@ A running build, installed profile entry, and public channel are separate states
 <!-- /existing-repository-recovery -->
 
 <!-- pre-release-0.15-status -->
-## Pre-release status — November 3, 2026
+## Earlier preview 0.15.0 delivery — November 3, 2026
 
-**Public pre-release 0.15.0 is published and verified.** See Release Notes for the exact build and verification evidence. Production remains on its separately verified release; check your installed version in VS Code.
+**Earlier public pre-release 0.15.0 was published and verified.** See Release Notes for the exact build and verification evidence. Production remains on its separately verified release; check your installed version in VS Code.
 
 [Plugin exports and archiving](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Plugin-Exports-and-Archiving) explains the new workflow and its limits. Earlier dated release evidence below is retained as history.
 <!-- /pre-release-0.15-status -->
@@ -58,7 +58,7 @@ Choose the folder containing the skill's own `SKILL.md` directly. In the publish
 
 ## I added .gitignore, but Git pull still refuses local files
 
-Ignored does not mean disposable. SkillJetty's pull checks ignored non-control files as well as ordinary local changes, so ignoring a draft `skills` or `releases` folder does not make a combined editing/sharing repository safe to overwrite. Preserve the files and resolve the repository state deliberately. Separate sibling work and sharing folders avoid this conflict without deleting your drafts. See the [ignore-file guidance](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Settings-and-Repository-Setup#git-ignore-files-useful-but-not-a-cure-for-a-dirty-repository).
+Ignored does not mean disposable. In 0.15.2, unrelated ignored files can remain in the repository during a pull. The extension checks the exact fetched commit for paths that would overwrite an ignored file or directory, and Git also refuses ignored-file overwrites at merge time. Ordinary local changes still require preservation. A private fetch reference keeps another fetch from changing the commit between inspection and merge. No ignored file is deleted to make a pull succeed.
 
 ## GitHub sign-in or repository access fails
 
@@ -118,3 +118,6 @@ The managed-workbench setup gate in preview 0.15.0 could make a saved Skills rep
 The 0.15.2 repair verifies the explicitly configured Git root against its saved connection and origin, then resumes its existing private data folder. The Configuration summary separates working files, the local Git repository, GitHub repository and branch. An individual skill is opened/imported from Start; it is not the sharing repository root.
 
 Setup feedback should change from requesting a chooser, to waiting for a selection, to checking the selected folder. Cancellation and errors must unlock the page. An optional notification should never hold this queue. If reporting an issue, include the installed version and the displayed error; save drafts before you choose to reload the editor.
+
+
+The 0.15.2 pull repair permits unrelated ignored files while rejecting incoming collisions. It inspects and merges the same immutable fetched commit, preserves shared FETCH_HEAD, and aborts if the repository connection, branch or starting HEAD changes during the operation.

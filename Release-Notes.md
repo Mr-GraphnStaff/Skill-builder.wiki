@@ -18,9 +18,9 @@ Restores accepted existing repository setups without managed-workbench conversio
 
 
 <!-- pre-release-0.15-status -->
-## Pre-release status — November 3, 2026
+## Earlier preview 0.15.0 delivery — November 3, 2026
 
-**Public pre-release 0.15.0 is published and verified.** See Release Notes for the exact build and verification evidence. Production remains on its separately verified release; check your installed version in VS Code.
+**Earlier public pre-release 0.15.0 was published and verified.** See Release Notes for the exact build and verification evidence. Production remains on its separately verified release; check your installed version in VS Code.
 
 [Plugin exports and archiving](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Plugin-Exports-and-Archiving) explains the new workflow and its limits. Earlier dated release evidence below is retained as history.
 <!-- /pre-release-0.15-status -->
@@ -141,3 +141,6 @@ For older implementation history, see the [source changelog](https://github.com/
 ## Marketplace category correction — prepared, not published
 
 SkillJetty is an AI skill-authoring tool. The source metadata for both channels is prepared to use the **AI** category. The already published packages and current listing categories have not been changed by that preparation. The inspected Marketplace management interface offers package upload for updates, with no category-only editor. No additional package was uploaded for this correction; delivery awaits the next authorized package update.
+
+
+The 0.15.2 pull repair permits unrelated ignored files while rejecting incoming collisions. It inspects and merges the same immutable fetched commit, preserves shared FETCH_HEAD, and aborts if the repository connection, branch or starting HEAD changes during the operation.

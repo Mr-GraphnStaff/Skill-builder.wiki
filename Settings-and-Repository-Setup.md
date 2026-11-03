@@ -13,9 +13,9 @@ A running build, installed profile entry, and public channel are separate states
 <!-- /existing-repository-recovery -->
 
 <!-- pre-release-0.15-status -->
-## Pre-release status — November 3, 2026
+## Earlier preview 0.15.0 delivery — November 3, 2026
 
-**Public pre-release 0.15.0 is published and verified.** See Release Notes for the exact build and verification evidence. Production remains on its separately verified release; check your installed version in VS Code.
+**Earlier public pre-release 0.15.0 was published and verified.** See Release Notes for the exact build and verification evidence. Production remains on its separately verified release; check your installed version in VS Code.
 
 [Plugin exports and archiving](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Plugin-Exports-and-Archiving) explains the new workflow and its limits. Earlier dated release evidence below is retained as history.
 <!-- /pre-release-0.15-status -->
@@ -379,6 +379,9 @@ If you separately put your **work folder** under version control, consider these
 
 These exclude the workbench's private records and preview/local-UAT data. They do not tell you to delete those folders: they can contain drafts' original archives, history and recovery material. Decide separately whether your draft `skills` and local `releases` belong in that repository. Do not publish private skills or local settings by accident.
 
-**If you deliberately use the same root for editing and sharing:** ignored non-control files still count as local work during **Git pull**. Ignoring `skills/`, `releases/` or another draft directory is not enough to make that combined repository safe to pull automatically. SkillJetty specifically tolerates its known untracked/ignored private control folders, but it does not treat arbitrary ignored folders as disposable. Tracked changes still need attention. The pull also rejects incoming private control paths instead of overwriting local records.
+**If you deliberately use the same root for editing and sharing:** 0.15.2 permits unrelated ignored files while preserving them. Incoming paths that collide with ignored files or directories block the pull, and tracked or ordinary untracked changes still need attention. Incoming private control paths are rejected. Ignoring a folder never authorizes overwriting or deleting its contents.
 
 Do not solve a warning by deleting your drafts, disabling checks or blindly resetting Git. Preserve or deliberately commit/move the relevant work, or return to separate work and sharing folders. See [Troubleshooting](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Troubleshooting).
+
+
+The 0.15.2 pull repair permits unrelated ignored files while rejecting incoming collisions. It inspects and merges the same immutable fetched commit, preserves shared FETCH_HEAD, and aborts if the repository connection, branch or starting HEAD changes during the operation.
