@@ -1,5 +1,13 @@
 # SkillJetty user guide
 
+<!-- pre-release-0.15-status -->
+## Pre-release status — November 3, 2026
+
+**Pre-release 0.15.0 is in verification; publication is not yet confirmed.** It adds Claude plugin submissions, Gemini App ZIP export, a managed workbench and reviewed local archiving. The existing public channels remain available; do not infer a new installed version from this notice.
+
+[Plugin exports and archiving](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Plugin-Exports-and-Archiving) explains the new workflow and its limits. Earlier dated release evidence below is retained as history.
+<!-- /pre-release-0.15-status -->
+
 SkillJetty by DAF-TECH helps you create, edit, check, package and share portable Agent Skills in VS Code.
 
 ## Release status — November 1, 2026

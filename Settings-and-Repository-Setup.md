@@ -1,5 +1,13 @@
 # Settings and repository setup
 
+<!-- pre-release-0.15-status -->
+## Pre-release status — November 3, 2026
+
+**Pre-release 0.15.0 is in verification; publication is not yet confirmed.** It adds Claude plugin submissions, Gemini App ZIP export, a managed workbench and reviewed local archiving. The existing public channels remain available; do not infer a new installed version from this notice.
+
+[Plugin exports and archiving](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Plugin-Exports-and-Archiving) explains the new workflow and its limits. Earlier dated release evidence below is retained as history.
+<!-- /pre-release-0.15-status -->
+
 Version note: **preview 0.13.2** retains the gear setup introduced in 0.13.1; **stable 0.12.2** retains the four-field/workbench setup of 0.12.1. These branding-only updates do not change settings, commands or data layout.
 
 ## Choose the instructions for your version

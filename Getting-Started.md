@@ -1,5 +1,13 @@
 # Getting started: your work folder is not your sharing repository
 
+<!-- pre-release-0.15-status -->
+## Pre-release status — November 3, 2026
+
+**Pre-release 0.15.0 is in verification; publication is not yet confirmed.** It adds Claude plugin submissions, Gemini App ZIP export, a managed workbench and reviewed local archiving. The existing public channels remain available; do not infer a new installed version from this notice.
+
+[Plugin exports and archiving](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Plugin-Exports-and-Archiving) explains the new workflow and its limits. Earlier dated release evidence below is retained as history.
+<!-- /pre-release-0.15-status -->
+
 Stable **0.12.2** and preview **0.13.2** are branding-only follow-ups to 0.12.1 and 0.13.1. Their runtime and folder behavior are unchanged. Below, the stable four-field setup applies to 0.12.2, and the preview gear setup introduced in 0.13.1 applies to 0.13.2.
 
 **Choose your version first.** Current preview **0.13.1** puts both repository choices into VS Code Extension Settings and shows a read-only workbench summary. Follow its [gear-based setup](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Settings-and-Repository-Setup#preview-0131-configure-once-with-the-gear) and [explicit Palette actions](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Command-Palette-Walkthrough#preview-0131-native-commands). Stable **0.12.1** and older preview **0.13.0** use the four fields plus workbench setup below. The folder layout and local editing/package steps remain the same; no existing work is moved. Publication does not prove this version is installed on your computer.

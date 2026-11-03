@@ -1,5 +1,13 @@
 # Concepts and folders: what goes where?
 
+<!-- pre-release-0.15-status -->
+## Pre-release status — November 3, 2026
+
+**Pre-release 0.15.0 is in verification; publication is not yet confirmed.** It adds Claude plugin submissions, Gemini App ZIP export, a managed workbench and reviewed local archiving. The existing public channels remain available; do not infer a new installed version from this notice.
+
+[Plugin exports and archiving](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Plugin-Exports-and-Archiving) explains the new workflow and its limits. Earlier dated release evidence below is retained as history.
+<!-- /pre-release-0.15-status -->
+
 Version note: stable **0.12.2** and preview **0.13.2** preserve the folder relationships below; they are branding-only follow-ups to 0.12.1 and 0.13.1.
 
 The folder relationships below stay the same in preview 0.13.1. Its repository choices move from workbench forms into Extension Settings; stable 0.12.1 and older preview 0.13.0 retain the older controls. Use the [version-specific setup guide](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Settings-and-Repository-Setup) for the correct screen.

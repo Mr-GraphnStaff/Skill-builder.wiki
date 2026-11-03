@@ -1,5 +1,13 @@
 # Troubleshooting
 
+<!-- pre-release-0.15-status -->
+## Pre-release status — November 3, 2026
+
+**Pre-release 0.15.0 is in verification; publication is not yet confirmed.** It adds Claude plugin submissions, Gemini App ZIP export, a managed workbench and reviewed local archiving. The existing public channels remain available; do not infer a new installed version from this notice.
+
+[Plugin exports and archiving](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Plugin-Exports-and-Archiving) explains the new workflow and its limits. Earlier dated release evidence below is retained as history.
+<!-- /pre-release-0.15-status -->
+
 ## The Identifier still shows the legacy publisher
 
 Stable **0.12.2** and preview **0.13.2** correct the public description, changelog and license branding. The publisher display name is **SeñorFarris** and product copy uses **SkillJetty by DAF-TECH**. Those changes do **not** change the technical **Identifier** shown in VS Code extension details, which still contains the legacy publisher identifier. The requested identifier correction is therefore **not fully fixed**.

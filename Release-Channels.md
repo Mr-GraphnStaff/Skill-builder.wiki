@@ -1,5 +1,13 @@
 # Release channels
 
+<!-- pre-release-0.15-status -->
+## Pre-release status — November 3, 2026
+
+**Pre-release 0.15.0 is in verification; publication is not yet confirmed.** It adds Claude plugin submissions, Gemini App ZIP export, a managed workbench and reviewed local archiving. The existing public channels remain available; do not infer a new installed version from this notice.
+
+[Plugin exports and archiving](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Plugin-Exports-and-Archiving) explains the new workflow and its limits. Earlier dated release evidence below is retained as history.
+<!-- /pre-release-0.15-status -->
+
 **Identifier migration remains unfinished.** The branding-copy updates below do not change VS Code's visible technical Identifier. Stable and preview remain on the existing listing; no new listing, transfer or automatic migration has been completed. Channel verification below concerns the current listing, not acceptance of a future identity migration.
 
 **Current versions — November 1, 2026:** stable **0.12.2** and public preview **0.13.2** are branding-only follow-ups to 0.12.1 and 0.13.1. Their runtime is unchanged. The preview gear setup remains preview-only; stable retains its prior setup. Check your installed version separately in VS Code.
