@@ -1,5 +1,17 @@
 # Troubleshooting
 
+<!-- existing-repository-recovery -->
+## Existing repository recovery — November 3, 2026
+
+**Recovery candidate 0.15.2 is undergoing verification and is not yet public.** The last catalog check found preview 0.15.0 and stable 0.12.2. A local 0.15.1 VSIX was a test candidate, not a Marketplace release.
+
+Preview 0.15.0 could reject an existing saved repository setup and remain on “Waiting” after folder selection. The repair restores the ordinary Create/Open → Edit → Check → Submit workflow for explicitly configured, previously connected repositories. Managed-workbench setup remains optional; existing repositories and drafts are not moved or converted.
+
+Use the Git repository root containing `.git` as the local repository and its root GitHub address as the remote. A skill/version folder and a GitHub `tree/` or `blob/` page are not repository settings. Do not add setup markers or move existing skills to bypass the error. See [the recovery troubleshooting guidance](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Troubleshooting#existing-repository-missing-or-workbench-selection-waits).
+
+A running build, installed profile entry, and public channel are separate states. Stay in the profile you intend to use and check its installed version; a later gallery install can replace a local test package.
+<!-- /existing-repository-recovery -->
+
 <!-- pre-release-0.15-status -->
 ## Pre-release status — November 3, 2026
 
@@ -97,3 +109,12 @@ For local timing details, run **SkillJetty: Show Performance Log** from the Comm
 ## Report a problem
 
 Open a [repository issue](https://github.com/Mr-GraphnStaff/Skill-builder/issues) with version/channel, action, expected result, actual result, and minimal reproducible steps. State whether an upload or PR already exists. Include only material you are authorized to share; omit credentials, private skills and private repository details.
+
+
+## Existing repository missing or workbench selection waits
+
+The managed-workbench setup gate in preview 0.15.0 could make a saved Skills repository look disconnected. A connection record can still exist even when the page says “Setup needed.” Preserve the repository and private preview data; do not recreate the repository, reset it, or fabricate a setup marker.
+
+The 0.15.2 repair verifies the explicitly configured Git root against its saved connection and origin, then resumes its existing private data folder. The Configuration summary separates working files, the local Git repository, GitHub repository and branch. An individual skill is opened/imported from Start; it is not the sharing repository root.
+
+Setup feedback should change from requesting a chooser, to waiting for a selection, to checking the selected folder. Cancellation and errors must unlock the page. An optional notification should never hold this queue. If reporting an issue, include the installed version and the displayed error; save drafts before you choose to reload the editor.

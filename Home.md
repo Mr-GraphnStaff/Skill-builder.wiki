@@ -1,5 +1,17 @@
 # SkillJetty user guide
 
+<!-- existing-repository-recovery -->
+## Existing repository recovery — November 3, 2026
+
+**Recovery candidate 0.15.2 is undergoing verification and is not yet public.** The last catalog check found preview 0.15.0 and stable 0.12.2. A local 0.15.1 VSIX was a test candidate, not a Marketplace release.
+
+Preview 0.15.0 could reject an existing saved repository setup and remain on “Waiting” after folder selection. The repair restores the ordinary Create/Open → Edit → Check → Submit workflow for explicitly configured, previously connected repositories. Managed-workbench setup remains optional; existing repositories and drafts are not moved or converted.
+
+Use the Git repository root containing `.git` as the local repository and its root GitHub address as the remote. A skill/version folder and a GitHub `tree/` or `blob/` page are not repository settings. Do not add setup markers or move existing skills to bypass the error. See [the recovery troubleshooting guidance](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Troubleshooting#existing-repository-missing-or-workbench-selection-waits).
+
+A running build, installed profile entry, and public channel are separate states. Stay in the profile you intend to use and check its installed version; a later gallery install can replace a local test package.
+<!-- /existing-repository-recovery -->
+
 <!-- pre-release-0.15-status -->
 ## Pre-release status — November 3, 2026
 
