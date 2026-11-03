@@ -1,5 +1,13 @@
 # Release notes
 
+<!-- project-experience -->
+## Project experience — November 3, 2026
+
+Preview **0.15.4 is being redesigned and tested; it is not yet public**. The verified public preview remains **0.15.3**, and stable remains **0.12.2**.
+
+The numbered wizard, hidden next actions and folder-setup lessons are being replaced with Home → Editor → Build / Share. The connected main action will build and upload together. Existing work stays preserved. The earlier 0.15.3 interface remains in use until verified delivery.
+<!-- /project-experience -->
+
 ## Preview 0.15.3 — verified delivery, November 3, 2026
 
 Start offers **Create a skill** and **Build a plugin**. Plugin review leads to
