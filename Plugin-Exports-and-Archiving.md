@@ -8,9 +8,16 @@
 The current instructions made plugin creation hard to discover: its choice appeared only at Submit, and optional Git settings dominated Start. A fresh local workbench could also inherit repository settings belonging to another folder. The repair puts Skill versus Plugin at Start, carries the choice through the steps, and keeps GitHub setup separate from local saving. Plugin exports from accepted existing repositories are also being repaired. No repository, draft or workbench is being adopted, moved or connected automatically.
 <!-- /simple-skill-plugin-flow -->
 
-Availability: pre-release 0.15.0. Consult Home/Release Channels for verified publication status. Production is unchanged.
+## Build a plugin in preview 0.15.3
 
-At Submit choose Portable skill (default), Claude plugin, or Both. Select a bundle name, description and version; choose the authored drafts to include. Open/import repository skills or restore saved skill versions as drafts before bundling them. Author, license and listing metadata are explicit choices. Never invent a license grant.
+1. Choose **Build a plugin** at Start.
+2. Open a `.skill` package, a folder containing `SKILL.md`, or a saved skill. With an accepted local connection, **Choose a skill from your repository** opens its folder picker without an online check.
+3. Check the skill, then choose **Review plugin**.
+4. Review the plugin name, description and included skills. Click **Save plugin ZIP** to create it locally. The version is suggested automatically; publisher details are optional.
+
+GitHub is not required. The saved ZIP appears at Done; installing it into Claude is a separate step. **Upload to GitHub (optional)** is a separate action. In **Save as**, choose **Both skill package and plugin ZIP** only when you also want the portable skill package.
+
+In preview 0.15.2 and earlier, the export choice was available only at Submit; those older steps do not describe the new task-first workflow. Consult the status above for current availability.
 
 The plugin contains `.claude-plugin/plugin.json`, a bundle README, and unchanged member skills under `skills/<name>/`. Bundles have their own version and member hashes. Both prepares all requested packages before any upload and uses separate review branches/PRs. Done lists each result. A partial upload remains partial; check recorded PRs before retrying. Review and merge each exact submission explicitly.
 
