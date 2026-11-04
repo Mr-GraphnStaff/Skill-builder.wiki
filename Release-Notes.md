@@ -4,6 +4,18 @@
 
 Published and publicly verified on November 3, 2026. Stable remains 0.12.2.
 
+Public validation was observed at **01:49:40 UTC on November 4** (November 3
+locally). The public package exactly matches CI **1013**, source
+`f50bfde2a2638c6b4fbd41ea98d9aa4084ab88c4`, SHA-256
+`b0395a4606eb62d9e2802e62c424d2dc0991163324b1db2eba859e2704c7fc08`.
+CI passed **505 tests**, zero failures, one platform skip. The original upload
+job retains its catalog-deadline failure; read-only reconciliation **1014
+succeeded**, with publishing disabled. There was one upload. Independent exact
+package security, 196-file installed parity, 38 native transitions and seven
+required retry criteria passed. An eighth case records the separate custom-notes
+limitation below. Default was installed from the official gallery; its open
+window was not reloaded. Other profiles and production remain unchanged.
+
 A Both submission now recognizes an unchanged portable skill that GitHub
 confirms was already merged, even after its review branch was deleted, and
 continues with the pending plugin. The check matches the repository, target
@@ -43,7 +55,7 @@ preserved; no folder rearrangement is required. Saved plugins reopen directly wi
 their name and included skills. Required choices and next actions stay visible.
 
 Public validation was independently observed at **22:19:43 UTC on November 3**.
-Preview **0.15.4** is validated and latest; stable remains **0.12.2**. The public VSIX
+At that observation, preview **0.15.4** was validated and latest; stable was **0.12.2**. The public VSIX
 exactly matches CI **1008**, source `26f058d71f250a9808a08a9fb8f12e996199e69b`,
 SHA-256 `3cb005e6b52edf12f29a48020ea022fe2fd91ecf6af3948da924ed285260529b`.
 The upload succeeded once at 22:13:22 UTC. CI1008 retains its failed catalog-deadline
