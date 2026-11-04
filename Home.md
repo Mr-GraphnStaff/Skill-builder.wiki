@@ -1,21 +1,28 @@
 # SkillJetty by DAF-TECH
 
-## Active upload retry issue — November 3, 2026
+## Preview 0.15.5 — upload retry repaired
 
-Preview 0.15.4 can stop a Both submission when an unchanged portable skill was already merged and its review branch was removed. The new plugin package remains local and has not uploaded. Preserve the packages and receipts; deleting caches does not repair this branch check. A fix is being verified. Check the existing PR before retrying; do not create a replacement version just to bypass this message.
+Preview **0.15.5 is published and publicly verified**. Stable remains **0.12.2**.
+Both submissions can reuse an exactly verified merged skill and continue with
+the pending plugin, preserving packages and receipts. Save your work, then run
+**Developer: Reload Window** after updating. See [Troubleshooting](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Troubleshooting)
+to retry an existing ZIP and [Release Notes](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Release-Notes)
+for verification and its limits.
+
+
 
 
 <!-- project-experience -->
 ## Project experience — November 3, 2026
 
-Preview **0.15.4 is published and verified**. Stable remains **0.12.2**. See [Release Notes](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Release-Notes) for verification and its limits.
+Preview **0.15.5 is published and verified**. Stable remains **0.12.2**. See [Release Notes](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Release-Notes) for verification and its limits.
 
 Home shows your work automatically. Required choices and next actions are visible. Build / Share runs the structural checks and offers build-and-upload directly for a connected repository. Existing files and connections are preserved.
 <!-- /project-experience -->
 
 ## Open, edit, build
 
-These steps describe **preview 0.15.4**. Stable 0.12.2 keeps its established skill interface. Use **Switch to Pre-Release Version** in VS Code Extensions for this redesigned project screen.
+These steps describe **preview 0.15.5**. Stable 0.12.2 keeps its established skill interface. Use **Switch to Pre-Release Version** in VS Code Extensions for this redesigned project screen.
 
 Open **SkillJetty: Open Workbench** in VS Code.
 

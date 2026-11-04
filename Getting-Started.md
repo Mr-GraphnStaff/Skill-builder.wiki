@@ -3,14 +3,14 @@
 <!-- project-experience -->
 ## Project experience — November 3, 2026
 
-Preview **0.15.4 is published and verified**. Stable remains **0.12.2**. See [Release Notes](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Release-Notes) for verification and its limits.
+Preview **0.15.5 is published and verified**. Stable remains **0.12.2**. See [Release Notes](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Release-Notes) for verification and its limits.
 
 Home shows your work automatically. Required choices and next actions are visible. Build / Share runs the structural checks and offers build-and-upload directly for a connected repository. Existing files and connections are preserved.
 <!-- /project-experience -->
 
 ## Open, edit, build
 
-These steps describe **preview 0.15.4**. Stable 0.12.2 keeps its established skill interface. Use **Switch to Pre-Release Version** in VS Code Extensions for this redesigned project screen.
+These steps describe **preview 0.15.5**. Stable 0.12.2 keeps its established skill interface. Use **Switch to Pre-Release Version** in VS Code Extensions for this redesigned project screen.
 
 Open **SkillJetty: Open Workbench** in VS Code.
 

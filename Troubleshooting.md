@@ -1,8 +1,36 @@
 # Troubleshooting
 
-## Active upload retry issue — November 3, 2026
+## Preview 0.15.5 — continue after a merged upload
 
-Preview 0.15.4 can stop a Both submission when an unchanged portable skill was already merged and its review branch was removed. The new plugin package remains local and has not uploaded. Preserve the packages and receipts; deleting caches does not repair this branch check. A fix is being verified. Check the existing PR before retrying; do not create a replacement version just to bypass this message.
+Published and publicly verified on November 3, 2026. Stable remains 0.12.2.
+
+A Both submission now recognizes an unchanged portable skill that GitHub
+confirms was already merged, even after its review branch was deleted, and
+continues with the pending plugin. The check matches the repository, target
+branch, PR and exact uploaded commit. A cached merge result or failed GitHub
+check is insufficient. Existing packages and receipts are preserved; the old
+portable upload is not repeated.
+
+After updating, save your work and run **Developer: Reload Window** in VS Code.
+Confirm SkillJetty shows **Installed pre-release 0.15.5**. On Home, open the built
+plugin with **Edit plugin**, then **Build / Share**. To retry the preserved ZIP,
+set its plugin Version to the already prepared version instead of accepting the
+next-version suggestion; choose **Both skill package and plugin ZIP** for a Both
+retry. Keep unchanged member versions and use **Build & upload**. Inspect each
+export's PR result. Plugin export, GitHub upload, PR merge
+and a Claude directory submission remain separate outcomes. Do not delete work
+or caches to retry. Local package checks do not prove application runtime behavior.
+
+Automated tests and independent package/native retry checks passed. No actual
+user plugin was uploaded during verification; live user retry and human
+usability acceptance remain unverified.
+
+Known separate limitation: reopening a plugin with custom plugin-only release
+notes can regenerate different notes and refuse to reuse that immutable version.
+The old ZIP is preserved and nothing uploads. Restore the original release notes
+explicitly before attempting that same version; do not delete the saved package.
+
+
 
 
 <!-- project-experience -->
