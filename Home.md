@@ -1,5 +1,10 @@
 # SkillJetty by DAF-TECH
 
+## Active upload retry issue — November 3, 2026
+
+Preview 0.15.4 can stop a Both submission when an unchanged portable skill was already merged and its review branch was removed. The new plugin package remains local and has not uploaded. Preserve the packages and receipts; deleting caches does not repair this branch check. A fix is being verified. Check the existing PR before retrying; do not create a replacement version just to bypass this message.
+
+
 <!-- project-experience -->
 ## Project experience — November 3, 2026
 

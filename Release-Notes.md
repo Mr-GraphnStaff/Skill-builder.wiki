@@ -1,5 +1,10 @@
 # Release notes
 
+## Active upload retry issue — November 3, 2026
+
+Preview 0.15.4 can stop a Both submission when an unchanged portable skill was already merged and its review branch was removed. The new plugin package remains local and has not uploaded. Preserve the packages and receipts; deleting caches does not repair this branch check. A fix is being verified. Check the existing PR before retrying; do not create a replacement version just to bypass this message.
+
+
 ## Preview 0.15.4 — simple build space and Git workflow
 
 **Build space → Local repository ↔ Remote repository.** Home shows existing work,
