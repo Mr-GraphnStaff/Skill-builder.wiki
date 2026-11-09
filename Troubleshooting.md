@@ -1,5 +1,43 @@
 # Troubleshooting
 
+> **Delivery status — November 9, 2026:** Stable **0.12.3** and preview **0.15.6** are published and publicly verified. Both include the guided repository connection repair.
+
+## Connect repository opens Settings
+
+The affected older preview builds route connection actions to Settings. In preview **0.15.6** and stable **0.12.3**, **Connect repository** and **Change connection** open the repository wizard.
+
+Save your work, update the intended channel when available, reload the VS Code window, and check SkillJetty's loaded version. If the action still opens Settings, report that version and profile. Do not assume another computer's installation or path applies to this one.
+
+## Choose a workbench and a local repository
+
+The **Workbench folder** holds SkillJetty's drafts, builds and recovery. The **Local repository** is a separate Git root containing your shared skills or ZIPs. The **Remote repository** is its matching GitHub address.
+
+Choose **Connect repository**, enter the GitHub URL, then select an existing local Git root or confirm **Create a local copy**. Review the full paths before connecting. A skill/version folder, GitHub `tree/` page and the workbench itself are not the local repository root.
+
+The GitHub remote must have an initial commit. For linked worktrees, redirected Git metadata or unsafe transport configuration, use a normal local copy whose exact root and remote can be verified. Do not rewrite an old remote or loosen global Git trust to bypass a warning.
+
+## Changing a URL did not change the connected repository
+
+A guided connection saves one complete local/remote pair. An old URL/path preference does not silently replace half of it. Use **Change connection** to complete the switch. Existing drafts and historical upload receipts keep their original locations and identities.
+
+If another window or Git operation changes the pairing/configuration during setup, SkillJetty stops before activating stale information. Reopen the connection flow and review the current mapping.
+
+## Cloning failed or temporary cleanup is busy
+
+The previous connection stays active. A failed copy is not treated as a connected repository. Existing files at the selected destination are not overwritten. Keep the complete error: it distinguishes the original cloning failure from any retained temporary or incomplete material.
+
+Do not delete drafts, receipts or caches to repair a connection. Inspect the reported retained location before deliberate cleanup; an incomplete destination must not be mistaken for a verified local copy.
+
+## Connecting is not syncing or uploading
+
+An existing local copy is checked without pulling its files. **Sync repository** explicitly downloads updates, protecting local edits and conflicting files. Uploading a package and merging its PR are later, separate actions.
+
+**Open skill from repository**, GitHub account switching and local package saving remain available. Local editing needs no GitHub sign-in. See [Connect and Sync](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Settings-and-Repository-Setup).
+
+## Earlier version-specific troubleshooting
+
+The dated sections below preserve earlier incidents and verification. Where setup instructions differ, use the repaired-version guide above for preview 0.15.6 or stable 0.12.3.
+
 ## Preview 0.15.5 — continue after a merged upload
 
 Published and publicly verified on November 3, 2026. Stable remains 0.12.2.
@@ -99,7 +137,7 @@ Start by noting the SkillJetty version and channel shown in VS Code, the action 
 
 ## I am not sure which folder or setting to choose
 
-Use the three parts shown in the header: **Build space**, **Local repository**, and **Remote repository**. Keep your existing connected project. For a new managed project, choose one build location; its default local Git copy is prepared by first upload or **Sync repository**. You do not need to create internal folders or run a setup command sequence. See [Connection and Sync](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Settings-and-Repository-Setup).
+In the repaired versions, use the visible **Workbench folder**, **Local repository**, and **Remote repository** mapping. Choose **Connect repository** to select an existing local copy or confirm a new clone. Connection and Sync are separate actions. Older accepted work remains preserved. See [Connection and Sync](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Settings-and-Repository-Setup).
 
 ## Git reports dubious ownership during upload
 
@@ -123,7 +161,7 @@ Use **Check PRs** if an earlier upload may already have succeeded. Avoid repeate
 
 ## The pre-release switch is missing
 
-See [Release Channels](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Release-Channels). Stable 0.12.1 overtook preview 0.11.13 in version ordering. Preview 0.13.0 repaired that ordering, and 0.15.4 is the current validated public preview. Refresh the extension details and check your installed version/profile if the option is still missing. This is independent of your GitHub login and skill repository contents.
+See [Release Channels](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Release-Channels) for current verified versions. Historically, stable 0.12.1 overtook preview 0.11.13; preview 0.13.0 repaired that ordering. Preview 0.15.6 is now publicly verified. Refresh extension details and check the installed version/profile if the option is missing. This is independent of GitHub login and skill repository contents.
 
 ### A publishing job timed out, but the version later appeared
 

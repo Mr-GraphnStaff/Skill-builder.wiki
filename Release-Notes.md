@@ -1,5 +1,41 @@
 # Release notes
 
+## Repository connection repair — November 9, 2026
+
+> **Delivery status — November 9, 2026:** Stable **0.12.3** and preview **0.15.6** are published and publicly verified. Both include the guided repository connection repair.
+
+**Connect repository** and **Change connection** now open a guided flow instead of generic Settings. Enter a GitHub repository, choose an existing local copy or confirm a new clone, and review the exact **workbench folder / local repository / remote repository** mapping. The local repository is separate from the workbench. Full paths remain visible.
+
+A connection is activated only after the complete pair is verified. Canceling, a mismatched origin, failed authentication, clone failure, changed settings or another window's changed connection preserve the previous accepted pair. Cloning across volumes is verified before activation; a competing destination is not overwritten. If cleanup is busy, the error retains the original clone failure and identifies retained temporary material.
+
+Connecting an existing local copy does not pull its files, move drafts or upload packages. **Sync repository**, **Open skill from repository**, account sign-in/switching, local package saving and explicit sharing remain distinct actions. Earlier receipts retain their original destination. Stable keeps its established skill interface; preview keeps its existing plugin/bundle features.
+
+### Preview 0.15.6 — publicly verified
+
+- Reviewed build **1085**, source [4803f8c](https://github.com/Mr-GraphnStaff/Skill-builder/commit/4803f8c7b2bd6daa92eaf2cd71cff8eb0bc06339).
+- SHA-256: `a00c7d5d1a3aa9bc7ba3e4e2bd43113c4a191b1b480a6035779faa73444e6835`.
+- CI: **557 tests**, **556 passed**, zero failed, one platform skip.
+- Independent security: **17/17 checks**, with **198 payload files** matching the reviewed package.
+- Exact-VSIX isolated Extension Host verification: **7 native checks passed**, with **zero Settings opens** from the connection actions.
+- The upload occurred once. Build 1085 retains its initial catalog-verification timeout. Read-only reconciliation **1088 succeeded**, confirming the original public package without another upload.
+
+Native dialogs, authentication responses and default-branch responses were scripted; Git operations used owned local fixture repositories. These checks do not establish live GitHub sign-in, human GUI/screen-reader acceptance, or installation on the user's work PC.
+
+### Stable 0.12.3 — publicly verified
+
+- Build **1087**, source [49a7351](https://github.com/Mr-GraphnStaff/Skill-builder/commit/49a735107c6dfa3b89027e9e865b1321a17da71c).
+- SHA-256: `bf444464679a74b76f68c21d97e21de3137d591ac87d3887acabc333b5546f0f`.
+- CI: **386/386 passed**, zero failures or skips.
+- Independent security: **20/20 checks**, with **183 payload files** matching the reviewed package.
+- Exact-VSIX isolated Extension Host verification: **7 native checks passed**, with **zero Settings opens**, exit 0 and **183-file installed parity**. Native dialogs/authentication responses were scripted and Git transport used owned local fixtures; live GitHub sign-in, human GUI/screen-reader acceptance and work-PC installation are not established.
+- The upload occurred once. Build 1087 retains its initial catalog-verification timeout. Independent read-only public verification confirmed validated latest stable 0.12.3 and exact approved bytes; no upload was repeated.
+
+**Final public verification — November 9, 23:19:51 UTC:** both packages match their approved SHA-256 values and every installed payload file. The catalog identifies 0.12.3 as validated stable and 0.15.6 as validated preview. Highest validated versions per channel and preview > stable ordering confirm catalog-based switching eligibility; the global-latest query identifies preview only. Neither computer's installed state or human channel-switch UI was checked.
+
+No repository, draft or package migration is part of this repair. The preview 0.15.5 merged-upload retry behavior and its separately recorded custom plugin-only notes limitation remain unchanged below.
+
+## Earlier releases
+
 ## Preview 0.15.5 — continue after a merged upload
 
 Published and publicly verified on November 3, 2026. Stable remains 0.12.2.

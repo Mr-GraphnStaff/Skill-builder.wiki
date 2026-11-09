@@ -1,27 +1,35 @@
 # Get started
 
-<!-- project-experience -->
-## Project experience — November 3, 2026
+> **Delivery status — November 9, 2026:** Stable **0.12.3** and preview **0.15.6** are published and publicly verified. Both include the guided repository connection repair.
 
-Preview **0.15.5 is published and verified**. Stable remains **0.12.2**. See [Release Notes](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Release-Notes) for verification and its limits.
+## Choose where work happens
 
-Home shows your work automatically. Required choices and next actions are visible. Build / Share runs the structural checks and offers build-and-upload directly for a connected repository. Existing files and connections are preserved.
-<!-- /project-experience -->
+Open **SkillJetty: Open Workbench** in VS Code. Choose a workbench folder for SkillJetty's drafts, builds and recovery. You do not need a GitHub connection to create, open, edit or build a skill.
 
-## Open, edit, build
+Your project summary names three locations: **Workbench folder**, **Local repository** and **Remote repository**. Paths are visible. The local Git repository is chosen separately from the workbench.
 
-These steps describe **preview 0.15.5**. Stable 0.12.2 keeps its established skill interface. Use **Switch to Pre-Release Version** in VS Code Extensions for this redesigned project screen.
+To share through GitHub, choose **Connect repository**, enter the repository address, then select an existing local Git copy or confirm **Create a local copy**. Review all three locations and connect. See the [short connection guide](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Settings-and-Repository-Setup). Connecting does not upload anything.
 
-Open **SkillJetty: Open Workbench** in VS Code.
+## Preview: open, edit, build
 
-1. **Home:** choose an existing skill, **New skill**, or **New plugin**.
-2. **Editor:** make your changes, then click **Build / Share**. Changes save automatically. Checks run for you; any errors link to the file that needs fixing.
-3. **Build / Share:** review the name and included skills. With a repository connected, **Build & upload** creates the package and uploads it in one action. **Save locally** is alongside it. Without a repository, build on this computer.
+Preview 0.15.6 keeps the redesigned project experience:
 
-The result shows the actual saved package and GitHub links. A plugin ZIP is created by the build action; installing it in Claude is separate. GitHub uploads open a pull request for review and are not merged automatically.
+1. **Home:** choose existing work, **New skill**, or **New plugin**.
+2. **Editor:** make changes, then choose **Build / Share**. Checks run for you and link errors to the relevant file.
+3. **Build / Share:** review the package. Use **Build & upload** with a connected repository, or save locally.
 
-Your project and sharing destination stay visible. SkillJetty remembers the project you explicitly choose and manages its internal files. Existing connected projects continue where they are. No folder migration or rearrangement is required.
+The selected build action creates the skill package or plugin ZIP. Installing a plugin into Claude, or submitting it to a directory, is separate. Preview's optional Gemini ZIP and compatibility report do not establish application runtime compatibility.
 
-The header shows **Build space → Local repository ↔ Remote repository**. Build space holds editable work and packages; the local Git copy connects to the remote. **Sync repository** brings remote changes into the local copy safely. For a new managed project, the first upload prepares the missing default local repository automatically. You do not need another folder-selection or setup command. Uploads open a review branch and pull request; merging stays a separate decision.
+## Stable: create, edit, check, submit
 
-[Plugin details](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Plugin-Exports-and-Archiving) · [Troubleshooting](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Troubleshooting) · [Repository settings](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Settings-and-Repository-Setup)
+Stable keeps its established skill workflow: create or open a skill, edit it, run the check, then save a package locally or submit through the connected repository. Version 0.12.3 repairs connection setup without promoting preview-only plugin/bundle features.
+
+## Continue and sync
+
+**Open skill from repository** opens a skill from your selected local copy. **Sync repository** downloads remote changes when requested. Account sign-in and switching stay available; do not paste credentials into GitHub addresses.
+
+Changing connections preserves drafts, packages, previous local repositories and upload receipts. Review branches and PRs require their own review/merge; an upload does not silently rewrite your visible local checkout.
+
+Save work before updating or reloading VS Code, then confirm the loaded version in SkillJetty. Public availability does not establish installation on every profile or computer.
+
+[Where files live](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Concepts-and-Folders) · [Plugin details](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Plugin-Exports-and-Archiving) · [Troubleshooting](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Troubleshooting)

@@ -1,16 +1,18 @@
 # Repository layout: drafts, saved versions and shared files
 
-<!-- pre-release-0.15-status -->
-## Pre-release status — November 3, 2026
+> **Delivery status — November 9, 2026:** Stable **0.12.3** and preview **0.15.6** are published and publicly verified. Both include the guided repository connection repair.
 
-**Public pre-release 0.15.0 is published and verified.** See Release Notes for the exact build and verification evidence. Production remains on its separately verified release; check your installed version in VS Code.
+## Workbench folder, local repository and remote repository
 
-[Plugin exports and archiving](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Plugin-Exports-and-Archiving) explains the new workflow and its limits. Earlier dated release evidence below is retained as history.
-<!-- /pre-release-0.15-status -->
+The workbench holds SkillJetty's editable drafts, saved builds, background preparation and recovery. A separate local Git repository holds the shared files, and its remote is the matching GitHub repository. The workbench itself does not need `.git`.
 
-Version note: stable **0.12.2** and preview **0.13.2** do not change the directory trees, package layout or copying behavior below; these are branding-only updates.
+Choose **Connect repository** or **Change connection**, enter the GitHub address, and select an existing local Git root or confirm a new local copy. Review the exact mapping before it becomes active. Full paths are visible. New pairs use separate folders; existing accepted work and historical upload receipts are not moved.
 
-The preview 0.13.1 settings consolidation does not change these directory layouts or move existing data. Its repository values are configured through the gear; references to workbench repository setup describe stable 0.12.1 and published preview 0.13.0. See the [version-specific settings guide](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Settings-and-Repository-Setup).
+**Sync repository** downloads changes explicitly. Connection does not upload a package, pull an existing working tree or merge a PR. The trees below explain the files; they are not folders you must create by hand.
+
+Stable keeps its established skill packaging. Preview retains its existing plugin/bundle layouts; see [Plugin Exports and Archiving](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Plugin-Exports-and-Archiving). The connection repair does not promote preview-only exports into stable.
+
+[Connect and Sync](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Settings-and-Repository-Setup) describes the repaired flow; [Release Notes](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Release-Notes) retains older settings and layout history.
 
 This page follows one example skill, **meeting-notes**, through its different locations. Every location has a different purpose. Directory names in the examples are fictional; the structure inside the work folder and published version follows SkillJetty's current guided workflow.
 

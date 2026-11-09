@@ -1,23 +1,33 @@
 # Where your work lives
 
-<!-- project-experience -->
-## Project experience — November 3, 2026
-
-Preview **0.15.4 is published and verified**. Stable remains **0.12.2**. See [Release Notes](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Release-Notes) for verification and its limits.
-
-Home shows your work automatically. Required choices and next actions are visible. Build / Share runs the structural checks and offers build-and-upload directly for a connected repository. Existing files and connections are preserved.
-<!-- /project-experience -->
+> **Delivery status — November 9, 2026:** Stable **0.12.3** and preview **0.15.6** are published and publicly verified. Both include the guided repository connection repair.
 
 ## Three parts
 
-**Build space** holds your editable skills, built packages and recovery copies. SkillJetty manages these files for you.
+**Workbench folder** is SkillJetty's background working area. It holds editable drafts, builds, internal records, temporary preparation and recovery. SkillJetty manages its internal folders.
 
-**Local repository** is the Git copy on this computer. **Sync repository** downloads remote changes safely. A new managed project prepares its default local repository on first upload, or when you choose Sync.
+**Local repository** is a separate Git copy on this computer. It contains the shared skill files, saved release bundles or plugin ZIPs tracked by your repository. You select an existing copy or let SkillJetty create one after confirmation.
 
-**Remote repository** is the connected GitHub destination. **Build & upload** creates the package and sends it there for review. A pull request still needs a merge before it reaches the default branch.
+**Remote repository** is the matching GitHub repository. It is where explicit uploads and Git synchronization go.
 
-The header shows all three. Names stay short; exact paths and the address are in their tooltips and settings. The build review shows the full remote address and target branch.
+For example, use `C:/SkillJetty-Work` for the workbench and `C:/Repositories/skills` for the local Git repository connected to `https://github.com/your-org/skills`. Do not select an individual skill/version folder as the Git root, or select the workbench as that Git root.
 
-Choose one build-space location when first needed; do not create a separate folder for every action. Existing accepted project connections continue in place. SkillJetty does not move your other files or choose another repository silently.
+## You choose the locations; SkillJetty manages the background files
 
-[Get started](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Getting-Started) · [Repository connection](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Settings-and-Repository-Setup)
+Choose **Connect repository** or **Change connection** to select the GitHub address and its matching local copy. Full paths and the destination are visible in the summary and confirmation. New connections use separate folders rather than placing the repository inside the workbench.
+
+Existing accepted work remains where it is. There is no automatic folder migration, draft movement, remote replacement or upload when a connection changes. Preview and stable preserve their separate existing work data; changing extension channels does not copy it.
+
+## Different actions mean different results
+
+- **Connect:** verify and save the local/remote pair. An existing copy stays unchanged.
+- **Create a local copy:** clone only into the displayed, confirmed new folder.
+- **Sync repository:** download remote changes explicitly, protecting local work.
+- **Build/save:** create a local package.
+- **Upload:** send a reviewed version to GitHub. PR review and merge follow separately.
+
+The workbench does not need to be a Git repository. Do not edit private catalogs or connection records by hand. Preserve recovery folders and upload receipts when troubleshooting.
+
+Preview retains its existing skill/plugin exports; stable retains its established skill packaging. See [Repository Layout](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Repository-Layout) for annotated trees rather than creating those internal folders yourself.
+
+[Get started](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Getting-Started) · [Connect and sync](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Settings-and-Repository-Setup)

@@ -1,27 +1,26 @@
 # Release channels
 
-## Preview 0.15.5 — upload retry repaired
+> **Delivery status — November 9, 2026:** Stable **0.12.3** and preview **0.15.6** are published and publicly verified. Both include the guided repository connection repair.
 
-Preview **0.15.5 is published and publicly verified**. Stable remains **0.12.2**.
-Both submissions can reuse an exactly verified merged skill and continue with
-the pending plugin, preserving packages and receipts. Save your work, then run
-**Developer: Reload Window** after updating. See [Troubleshooting](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Troubleshooting)
-to retry an existing ZIP and [Release Notes](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Release-Notes)
-for verification and its limits.
+| Channel | Repository-connection repair | Public delivery |
+|---|---|---|
+| Preview | 0.15.6 | Publicly verified against the reviewed package. The original upload was not repeated. |
+| Stable | 0.12.3 | Publicly verified against the reviewed package. The original upload was not repeated. |
 
+Read-only public checks at **23:19:51 UTC on November 9** confirmed both validated channel versions, exact reviewed package bytes and catalog-based channel-switch eligibility. Human UI and either computer's installed state remain unverified.
 
+Preview 0.15.6 is numerically newer than stable 0.12.3. Both channels continue using the existing `DavidFarris.skill-builder` Marketplace listing. The supported business-publisher transfer remains a separate pending decision; no replacement listing or identifier migration is part of this repair.
 
+## What each channel contains
 
-<!-- project-experience -->
-## Project experience — November 3, 2026
+The repository wizard is the same human workflow: **Connect repository → GitHub address → existing local copy or confirmed clone → review the complete mapping**. Workbench files stay separate from the selected local Git repository. Connecting does not upload anything.
 
-Preview **0.15.5 is published and verified**. Stable remains **0.12.2**. See [Release Notes](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Release-Notes) for verification and its limits.
+Stable preserves its established skill interface. Preview retains its existing redesigned project screen and plugin/bundle exports. Publishing the connection fix to stable does not promote those preview features.
 
-Home shows your work automatically. Required choices and next actions are visible. Build / Share runs the structural checks and offers build-and-upload directly for a connected repository. Existing files and connections are preserved.
-<!-- /project-experience -->
+## Change channels in VS Code
 
-Stable **0.12.2** keeps its established interface. Public preview **0.15.5** has the redesigned project experience. Both use the existing `DavidFarris.skill-builder` listing. The business-publisher transfer is still pending; no replacement listing or migration has been completed.
+Open SkillJetty's extension details and choose **Switch to Pre-Release Version** or **Switch to Release Version**, when available. Channel selection applies to that VS Code profile. It does not move drafts or establish which version an already-open window has loaded.
 
-In VS Code Extensions, choose **Switch to Pre-Release Version** to use preview or **Switch to Release Version** for stable. Channel switching changes the installed extension in that profile; it does not move work or prove which version an already-open window has loaded. The SkillJetty header identifies the running version.
+Save your work, update the intended channel, then use **Developer: Reload Window**. Check the version shown by SkillJetty. Public catalog verification and isolated test installation do not prove that your home or work computer has updated.
 
-The public latest-version flags, exact preview package and both bounded runtime switch cases are verified for this delivery. Other devices, automatic updating and human GUI acceptance are not established.
+See [Release Notes](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Release-Notes) for exact builds, package hashes and checks. Earlier 0.15.5 delivery and retry evidence remains in the historical notes.

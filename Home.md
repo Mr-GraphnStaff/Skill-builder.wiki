@@ -1,41 +1,27 @@
-> **Repository connection repair — November 9, 2026 (pending):** Connect repository in the current builds opens Settings instead of a guided connection flow. A fix is being prepared for pre-release 0.15.6 and stable 0.12.3. It separates the workbench folder from the local Git repository, connects the matching GitHub remote, and offers a confirmed clone. Neither new version is claimed available yet. Existing work and upload receipts are preserved.
-
 # SkillJetty by DAF-TECH
 
-## Preview 0.15.5 — upload retry repaired
+> **Delivery status — November 9, 2026:** Stable **0.12.3** and preview **0.15.6** are published and publicly verified. Both include the guided repository connection repair.
 
-Preview **0.15.5 is published and publicly verified**. Stable remains **0.12.2**.
-Both submissions can reuse an exactly verified merged skill and continue with
-the pending plugin, preserving packages and receipts. Save your work, then run
-**Developer: Reload Window** after updating. See [Troubleshooting](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Troubleshooting)
-to retry an existing ZIP and [Release Notes](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Release-Notes)
-for verification and its limits.
+## Three locations, one connection
 
+- **Workbench folder:** SkillJetty's drafts, builds, temporary work and recovery files.
+- **Local repository:** the Git copy on this computer containing your shared skills and ZIP files.
+- **Remote repository:** the matching repository on GitHub.
 
+The workbench and local Git repository are separate folders. Full paths and the remote destination are visible in your project summary.
 
+Choose **Connect repository** or **Change connection**. Enter the GitHub repository, choose an existing local copy or **Create a local copy**, then review the exact folders and remote before connecting. This opens a connection flow, not generic Settings. Creating a local copy requires confirmation. Nothing is uploaded during setup.
 
-<!-- project-experience -->
-## Project experience — November 3, 2026
+**Sync repository** downloads remote changes when you request it. **Open skill from repository** lets you continue work from that copy. GitHub sign-in and account switching remain available; local editing and building need no GitHub account.
 
-Preview **0.15.5 is published and verified**. Stable remains **0.12.2**. See [Release Notes](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Release-Notes) for verification and its limits.
+[Connect a repository](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Settings-and-Repository-Setup) · [Get started](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Getting-Started) · [Where files live](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Concepts-and-Folders)
 
-Home shows your work automatically. Required choices and next actions are visible. Build / Share runs the structural checks and offers build-and-upload directly for a connected repository. Existing files and connections are preserved.
-<!-- /project-experience -->
+## Build locally or share
 
-## Open, edit, build
+Preview retains its **Home → Editor → Build / Share** workflow, skill and Claude plugin exports, and optional Gemini ZIPs. Stable retains its established skill **Create/Open → Edit → Check → Submit** workflow. The connection repair does not promote preview's plugin/bundle features into stable.
 
-These steps describe **preview 0.15.5**. Stable 0.12.2 keeps its established skill interface. Use **Switch to Pre-Release Version** in VS Code Extensions for this redesigned project screen.
+Connecting a repository does not move drafts, pull an existing checkout, upload a package or merge a PR. Choose the build or share action separately. A saved package, GitHub upload, PR merge and installation in another application are separate results.
 
-Open **SkillJetty: Open Workbench** in VS Code.
+The earlier preview 0.15.5 merged-upload retry repair remains included. Its separate custom plugin-only release-notes limitation is retained in [Release Notes](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Release-Notes); do not delete old ZIPs or receipts to retry.
 
-1. **Home:** choose an existing skill, **New skill**, or **New plugin**.
-2. **Editor:** make your changes, then click **Build / Share**. Changes save automatically. Checks run for you; any errors link to the file that needs fixing.
-3. **Build / Share:** review the name and included skills. With a repository connected, **Build & upload** creates the package and uploads it in one action. **Save locally** is alongside it. Without a repository, build on this computer.
-
-The result shows the actual saved package and GitHub links. A plugin ZIP is created by the build action; installing it in Claude is separate. GitHub uploads open a pull request for review and are not merged automatically.
-
-Your project and sharing destination stay visible. SkillJetty remembers the project you explicitly choose and manages its internal files. Existing connected projects continue where they are. No folder migration or rearrangement is required.
-
-The header shows **Build space → Local repository ↔ Remote repository**. Build space holds editable work and packages; the local Git copy connects to the remote. **Sync repository** brings remote changes into the local copy safely. For a new managed project, the first upload prepares the missing default local repository automatically. You do not need another folder-selection or setup command. Uploads open a review branch and pull request; merging stays a separate decision.
-
-[Plugin details](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Plugin-Exports-and-Archiving) · [Troubleshooting](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Troubleshooting) · [Repository settings](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Settings-and-Repository-Setup)
+[Release channels](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Release-Channels) · [Release notes and verification limits](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Release-Notes) · [Troubleshooting](https://github.com/Mr-GraphnStaff/Skill-builder/wiki/Troubleshooting)
