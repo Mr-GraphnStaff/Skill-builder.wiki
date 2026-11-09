@@ -1,3 +1,5 @@
+> **Repository connection repair — November 9, 2026 (pending):** Connect repository in the current builds opens Settings instead of a guided connection flow. A fix is being prepared for pre-release 0.15.6 and stable 0.12.3. It separates the workbench folder from the local Git repository, connects the matching GitHub remote, and offers a confirmed clone. Neither new version is claimed available yet. Existing work and upload receipts are preserved.
+
 # SkillJetty by DAF-TECH
 
 ## Preview 0.15.5 — upload retry repaired
