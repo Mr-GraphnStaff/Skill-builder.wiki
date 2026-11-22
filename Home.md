@@ -1,10 +1,6 @@
 # SkillJetty by DAF-TECH
 
-> **Preview update in progress — November 22, 2026.** Version 0.15.7 adds **Open a plugin folder** for editing, packaging for Claude, and GitHub review. Check [Release Channels](Release-Channels) for verified availability.
-
-> **Known connection issue — November 9:** Preview 0.15.6 and stable 0.12.3 reject an existing local repository when its SkillJetty workbench is a child folder. A corrective fix is in progress; no correction is published yet. Preserve the existing repository, workbench and drafts. No folder move or cache deletion is required to investigate this issue.
-
-> **Delivery status — November 9, 2026:** Stable **0.12.3** and preview **0.15.6** are published and publicly verified. Both include the guided repository connection repair.
+> **Delivery status — November 22, 2026.** Public pre-release **0.15.7** adds **Open a plugin folder** for editing, packaging for Claude, and GitHub review. Stable is **0.12.3**. See [Release Channels](Release-Channels) for verification.
 
 ## Three locations, one connection
 
@@ -12,7 +8,7 @@
 - **Local repository:** the Git copy on this computer containing your shared skills and ZIP files.
 - **Remote repository:** the matching repository on GitHub.
 
-The workbench and local Git repository are separate folders. Full paths and the remote destination are visible in your project summary.
+The workbench and local Git repository have distinct roots. Preview 0.15.7 can connect an existing repository that contains a private workbench after checking that Git excludes its files. Full paths and the remote destination are visible in your project summary.
 
 Choose **Connect repository** or **Change connection**. Enter the GitHub repository, choose an existing local copy or **Create a local copy**, then review the exact folders and remote before connecting. This opens a connection flow, not generic Settings. Creating a local copy requires confirmation. Nothing is uploaded during setup.
 

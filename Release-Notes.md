@@ -2,7 +2,11 @@
 
 ## Preview 0.15.7 — November 22, 2026
 
-**Publication in progress.** Choose **Open a plugin folder** to import an editable copy, save a ZIP for manual Claude upload or a Cowork `.plugin` archive, or submit the complete plugin to GitHub for review. The preview also allows a private workbench inside an existing repository after checking that Git excludes it. Check [Release Channels](Release-Channels) for verified availability.
+Choose **Open a plugin folder** to import an editable copy, save a ZIP for manual Claude upload or a Cowork `.plugin` archive, or submit the complete plugin to GitHub for review. The preview also allows a private workbench inside an existing repository after checking that Git excludes it.
+
+Azure DevOps [build 1195](https://dev.azure.com/DAF-TECH/SkillJetty/_build/results?buildId=1195) built source `b1258c9b876c00f17176d5cb64cb1a94dc47b27e`. The verified public payload matches the reviewed build. Stable remains 0.12.3. See [Release Channels](Release-Channels) for channel availability.
+
+CI recorded 573 passing tests, one platform skip, and successful dependency audits. The public VSIX is byte-for-byte identical to the approved artifact. Its SHA-256 is `dd444b65b35d7030bcb5a19430f16f4f68d76ea1fd92a73d743ed0c7229baf06`. The original upload succeeded on its first attempt. The catalog became visible after the publishing run's verification timeout.
 
 ## Repository connection repair — November 9, 2026
 

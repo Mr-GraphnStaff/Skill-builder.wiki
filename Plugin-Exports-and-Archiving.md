@@ -1,5 +1,9 @@
 # Build and share a plugin
 
+## Open an existing Claude plugin folder
+
+In pre-release 0.15.7, choose **Open a plugin folder** and select the root containing `.claude-plugin/plugin.json`. **Import and edit** opens a copy in VS Code. **Save ZIP for Claude** prepares a manual upload, and **Save Cowork .plugin file** creates a ZIP with the suffix used for Cowork's in-chat install preview. **Submit to GitHub for review** prepares the plugin and opens or finds a pull request in the connected repository after you confirm the destination.
+
 <!-- project-experience -->
 ## Project experience — November 3, 2026
 

@@ -1,23 +1,19 @@
 # Release channels
 
-> **November 22, 2026.** Preview 0.15.7 is being prepared for publication. The table below records the verified channels.
+> **Delivery status — November 22, 2026.** The Marketplace catalog confirms both channels below.
 
-> **Delivery status — November 9, 2026:** Stable **0.12.3** and preview **0.15.6** are published and publicly verified. Both include the guided repository connection repair.
-
-| Channel | Repository-connection repair | Public delivery |
+| Channel | Latest version | Public delivery |
 |---|---|---|
-| Preview | 0.15.6 | Publicly verified against the reviewed package. The original upload was not repeated. |
-| Stable | 0.12.3 | Publicly verified against the reviewed package. The original upload was not repeated. |
+| Pre-release | 0.15.7 | Validated pre-release. The public extension payload matches the reviewed build. |
+| Stable | 0.12.3 | Validated stable release. |
 
-Read-only public checks at **23:19:51 UTC on November 9** confirmed both validated channel versions, exact reviewed package bytes and catalog-based channel-switch eligibility. Human UI and either computer's installed state remain unverified.
-
-Preview 0.15.6 is numerically newer than stable 0.12.3. Both channels continue using the existing `DavidFarris.skill-builder` Marketplace listing. The supported business-publisher transfer remains a separate pending decision; no replacement listing or identifier migration is part of this repair.
+Pre-release 0.15.7 is newer than stable 0.12.3, preserving catalog eligibility to switch channels under `DavidFarris.skill-builder`. Check the active VS Code profile for the loaded version.
 
 ## What each channel contains
 
-The repository wizard is the same human workflow: **Connect repository → GitHub address → existing local copy or confirmed clone → review the complete mapping**. Workbench files stay separate from the selected local Git repository. Connecting does not upload anything.
+Use **Connect repository**, enter the GitHub address, select an existing local copy or confirm a new clone, and review the complete mapping. Preview 0.15.7 can connect a repository containing its Git-excluded private workbench.
 
-Stable preserves its established skill interface. Preview retains its existing redesigned project screen and plugin/bundle exports. Publishing the connection fix to stable does not promote those preview features.
+Stable has the established skill interface. Preview adds **Open a plugin folder** for editing, Claude packaging, and GitHub review.
 
 ## Change channels in VS Code
 

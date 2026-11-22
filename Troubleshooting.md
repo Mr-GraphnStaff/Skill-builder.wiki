@@ -1,6 +1,10 @@
 # Troubleshooting
 
-> **Delivery status — November 9, 2026:** Stable **0.12.3** and preview **0.15.6** are published and publicly verified. Both include the guided repository connection repair.
+> **Delivery status — November 22, 2026.** Public pre-release **0.15.7** includes plugin-folder handling and the nested-workbench connection fix. Stable is **0.12.3**.
+
+## Open a plugin folder is missing
+
+Check the installed version and selected VS Code profile. The command is available in pre-release 0.15.7 from Workbench Home and the Command Palette. Select the plugin root containing `.claude-plugin/plugin.json`. For a manual upload in Claude, choose **Save ZIP for Claude** and upload the ZIP from Claude's plugin settings.
 
 ## Connect repository opens Settings
 
@@ -11,6 +15,8 @@ Save your work, update the intended channel when available, reload the VS Code w
 ## Choose a workbench and a local repository
 
 The **Workbench folder** holds SkillJetty's drafts, builds and recovery. The **Local repository** is a separate Git root containing your shared skills or ZIPs. The **Remote repository** is its matching GitHub address.
+
+Preview 0.15.7 can connect an existing repository containing its private workbench as a child. SkillJetty checks whether any workbench files are tracked and confirms the local Git exclusion when needed.
 
 Choose **Connect repository**, enter the GitHub URL, then select an existing local Git root or confirm **Create a local copy**. Review the full paths before connecting. A skill/version folder, GitHub `tree/` page and the workbench itself are not the local repository root.
 
@@ -36,7 +42,7 @@ An existing local copy is checked without pulling its files. **Sync repository**
 
 ## Earlier version-specific troubleshooting
 
-The dated sections below preserve earlier incidents and verification. Where setup instructions differ, use the repaired-version guide above for preview 0.15.6 or stable 0.12.3.
+The dated sections below preserve earlier incidents and verification. Use the guide above for preview 0.15.7 or stable 0.12.3.
 
 ## Preview 0.15.5 — continue after a merged upload
 

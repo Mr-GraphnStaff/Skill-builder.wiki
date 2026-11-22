@@ -10,7 +10,7 @@
 | Local repository | Your separate Git copy containing shared skills and ZIP files | `C:/Repositories/skills` |
 | Remote repository | The GitHub destination paired with that local copy | `https://github.com/your-org/skills` |
 
-Use separate workbench and local repository folders. For a new connection, neither should contain the other. Existing accepted setups remain preserved; changing a connection does not reorganize their drafts or packages.
+Use distinct workbench and local repository roots. Preview 0.15.7 supports an existing local repository that contains a private workbench after checking that the workbench is untracked and Git-excluded. Stable 0.12.3 requires separate locations. Changing a connection preserves existing drafts and packages in place.
 
 ## Connect or change a repository
 
