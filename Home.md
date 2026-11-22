@@ -1,5 +1,7 @@
 # SkillJetty by DAF-TECH
 
+> **Preview update in progress — November 22, 2026.** Version 0.15.7 adds **Open a plugin folder** for editing, packaging for Claude, and GitHub review. Check [Release Channels](Release-Channels) for verified availability.
+
 > **Known connection issue — November 9:** Preview 0.15.6 and stable 0.12.3 reject an existing local repository when its SkillJetty workbench is a child folder. A corrective fix is in progress; no correction is published yet. Preserve the existing repository, workbench and drafts. No folder move or cache deletion is required to investigate this issue.
 
 > **Delivery status — November 9, 2026:** Stable **0.12.3** and preview **0.15.6** are published and publicly verified. Both include the guided repository connection repair.

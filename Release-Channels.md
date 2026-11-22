@@ -1,5 +1,7 @@
 # Release channels
 
+> **November 22, 2026.** Preview 0.15.7 is being prepared for publication. The table below records the verified channels.
+
 > **Delivery status — November 9, 2026:** Stable **0.12.3** and preview **0.15.6** are published and publicly verified. Both include the guided repository connection repair.
 
 | Channel | Repository-connection repair | Public delivery |

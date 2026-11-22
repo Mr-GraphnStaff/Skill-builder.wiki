@@ -1,5 +1,9 @@
 # Release notes
 
+## Preview 0.15.7 — November 22, 2026
+
+**Publication in progress.** Choose **Open a plugin folder** to import an editable copy, save a ZIP for manual Claude upload or a Cowork `.plugin` archive, or submit the complete plugin to GitHub for review. The preview also allows a private workbench inside an existing repository after checking that Git excludes it. Check [Release Channels](Release-Channels) for verified availability.
+
 ## Repository connection repair — November 9, 2026
 
 > **Delivery status — November 9, 2026:** Stable **0.12.3** and preview **0.15.6** are published and publicly verified. Both include the guided repository connection repair.
