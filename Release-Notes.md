@@ -1,13 +1,13 @@
 # Release notes
 
-## Preview 0.15.8 — November 25, 2026 (publication pending)
+## Preview 0.15.8 — November 25, 2026 (uploaded; catalog verification pending)
 
 - Open Claude-format `.plugin` and plugin ZIP archives from Anthropic and other authors. Original archive bytes are retained; the complete editable copy preserves commands, agents, hooks, connectors, metadata and binary assets. Imported scripts are not executed.
 - After editing in VS Code, use **Export or upload this plugin** for the same copy. Unpacked plugin folders remain supported.
 - Choose **Replace this version on GitHub**, or **Replace this version** in a bundle build, to reuse an existing version or explicitly select an older one. Earlier packages and upload/review receipts remain recoverable, and normal Git commits preserve earlier repository content. A pull request still needs review and merge.
 - Package inspection independently rejects private plugin imports, drafts and exports.
 
-Source [fd3d510](https://github.com/Mr-GraphnStaff/Skill-builder/commit/fd3d51037e969c4556c007d19c83542e61cc0ad8), [Azure build 1205](https://dev.azure.com/DAF-TECH/SkillJetty/_build/results?buildId=1205), [release task 420](https://dev.azure.com/DAF-TECH/SkillJetty/_workitems/edit/420). Focused local verification: 33 passes, no failures, one platform skip; production dependency audit found no vulnerabilities. Full committed CI verification and Marketplace publication are pending. This does not establish human UAT, live Claude execution or existing home/work installations. Latest verified preview is 0.15.7; stable is 0.12.3.
+Source [076f8ed](https://github.com/Mr-GraphnStaff/Skill-builder/commit/076f8ed0af3264a2ff22e223df845dbc63b65afc), [Azure build 1206](https://dev.azure.com/DAF-TECH/SkillJetty/_build/results?buildId=1206), [release task 420](https://dev.azure.com/DAF-TECH/SkillJetty/_workitems/edit/420). Focused local verification: 33 passes, no failures, one platform skip; production dependency audit found no vulnerabilities. Full committed CI1206 verification passed: 576 tests passed, zero failed and one platform skip. Ten scripted exact-artifact native checks passed; 203 installed payload files match the reviewed VSIX. Production dependency audit found zero vulnerabilities; the high-severity build-tool gate passed with six moderate findings retained for follow-up. Protected approval was recorded. Build 1206 uploaded the version once at 13:05:11 UTC; every public payload read matched the artifact, but catalog visibility exceeded its five-minute verification window. Build 1206 retains that failed verification result. [Read-only reconciliation 1207](https://dev.azure.com/DAF-TECH/SkillJetty/_build/results?buildId=1207) is verifying the original source/build/artifact and catalog without uploading again. This does not establish human UAT, live Claude execution or existing home/work installations. Latest verified preview is 0.15.7; stable is 0.12.3.
 
 ## Preview 0.15.7 — November 22, 2026
 

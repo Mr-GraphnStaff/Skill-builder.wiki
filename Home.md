@@ -1,6 +1,6 @@
 # SkillJetty by DAF-TECH
 
-> **Release in progress — November 25, 2026.** Preview **0.15.8** adds direct `.plugin`/plugin ZIP opening and explicit plugin-version replacement. [Build 1205](https://dev.azure.com/DAF-TECH/SkillJetty/_build/results?buildId=1205) is checking the release. Latest verified preview remains **0.15.7** and stable **0.12.3** until public verification completes.
+> **Catalog verification pending — November 25, 2026.** Preview **0.15.8** was uploaded once and its public package matches the reviewed artifact. [Read-only reconciliation 1207](https://dev.azure.com/DAF-TECH/SkillJetty/_build/results?buildId=1207) is checking Marketplace visibility. Latest catalog-verified preview remains **0.15.7**, stable **0.12.3**, until that check completes.
 
 > **Delivery status — November 22, 2026.** Public pre-release **0.15.7** adds **Open a plugin folder** for editing, packaging for Claude, and GitHub review. Stable is **0.12.3**. See [Release Channels](Release-Channels) for verification.
 

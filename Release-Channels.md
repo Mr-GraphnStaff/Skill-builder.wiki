@@ -1,6 +1,6 @@
 # Release channels
 
-> **November 25, 2026: preview 0.15.8 is pending.** Publication is authorized; [build 1205](https://dev.azure.com/DAF-TECH/SkillJetty/_build/results?buildId=1205) must finish its checks, protected approval, upload and public verification. The confirmed versions below remain current until then. Installation in an existing VS Code profile is a separate check.
+> **November 25, 2026: 0.15.8 upload confirmed; catalog verification pending.** Tests, reviews, exact-artifact installation checks and protected approval passed. The public package matches the approved build. [Read-only reconciliation 1207](https://dev.azure.com/DAF-TECH/SkillJetty/_build/results?buildId=1207) is checking visibility without another upload. The catalog-verified versions below remain current until then.
 
 > **Delivery status — November 22, 2026.** The Marketplace catalog confirms both channels below.
 
