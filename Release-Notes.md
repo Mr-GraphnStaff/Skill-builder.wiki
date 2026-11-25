@@ -1,5 +1,14 @@
 # Release notes
 
+## Preview 0.15.8 — November 25, 2026 (publication pending)
+
+- Open Claude-format `.plugin` and plugin ZIP archives from Anthropic and other authors. Original archive bytes are retained; the complete editable copy preserves commands, agents, hooks, connectors, metadata and binary assets. Imported scripts are not executed.
+- After editing in VS Code, use **Export or upload this plugin** for the same copy. Unpacked plugin folders remain supported.
+- Choose **Replace this version on GitHub**, or **Replace this version** in a bundle build, to reuse an existing version or explicitly select an older one. Earlier packages and upload/review receipts remain recoverable, and normal Git commits preserve earlier repository content. A pull request still needs review and merge.
+- Package inspection independently rejects private plugin imports, drafts and exports.
+
+Source [fd3d510](https://github.com/Mr-GraphnStaff/Skill-builder/commit/fd3d51037e969c4556c007d19c83542e61cc0ad8), [Azure build 1205](https://dev.azure.com/DAF-TECH/SkillJetty/_build/results?buildId=1205), [release task 420](https://dev.azure.com/DAF-TECH/SkillJetty/_workitems/edit/420). Focused local verification: 33 passes, no failures, one platform skip; production dependency audit found no vulnerabilities. Full committed CI verification and Marketplace publication are pending. This does not establish human UAT, live Claude execution or existing home/work installations. Latest verified preview is 0.15.7; stable is 0.12.3.
+
 ## Preview 0.15.7 — November 22, 2026
 
 Choose **Open a plugin folder** to import an editable copy, save a ZIP for manual Claude upload or a Cowork `.plugin` archive, or submit the complete plugin to GitHub for review. The preview also allows a private workbench inside an existing repository after checking that Git excludes it.

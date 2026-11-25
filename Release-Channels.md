@@ -1,5 +1,7 @@
 # Release channels
 
+> **November 25, 2026: preview 0.15.8 is pending.** Publication is authorized; [build 1205](https://dev.azure.com/DAF-TECH/SkillJetty/_build/results?buildId=1205) must finish its checks, protected approval, upload and public verification. The confirmed versions below remain current until then. Installation in an existing VS Code profile is a separate check.
+
 > **Delivery status — November 22, 2026.** The Marketplace catalog confirms both channels below.
 
 | Channel | Latest version | Public delivery |

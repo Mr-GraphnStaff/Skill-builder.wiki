@@ -1,5 +1,7 @@
 # Get started
 
+> **Preview 0.15.8 is in release checks — November 25, 2026.** It adds **Open a skill or plugin file** for `.plugin`/plugin ZIP archives and **Export or upload this plugin** for the edited copy. To reuse a plugin version, choose **Replace this version on GitHub**, or **Replace this version** in a bundle build. Prior packages/receipts and Git history are preserved. Check [Release Channels](Release-Channels) for publication; the latest verified preview is currently 0.15.7.
+
 > **Delivery status — November 9, 2026:** Stable **0.12.3** and preview **0.15.6** are published and publicly verified. Both include the guided repository connection repair.
 
 ## Choose where work happens
