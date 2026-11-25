@@ -1,6 +1,6 @@
 # Where your work lives
 
-> **Preview 0.15.8 folder additions (publication pending).** `plugin-imports/` retains original `.plugin`/plugin ZIP bytes and hashes; `plugin-drafts/` contains the complete editable copy; `plugin-exports/` holds ZIP/`.plugin` output. Explicit version replacement preserves earlier packages and upload/review receipts in `.skill-workbench/replaced/`. Keep these folders in a workbench backup. Imported archives and recovery data are excluded from the extension package. See [Release Channels](Release-Channels) for current availability.
+> **Public preview 0.15.8 folder additions — verified November 25, 2026.** `plugin-imports/` retains original `.plugin`/plugin ZIP bytes and hashes; `plugin-drafts/` contains the complete editable copy; `plugin-exports/` holds ZIP/`.plugin` output. Explicit version replacement preserves earlier packages and upload/review receipts in `.skill-workbench/replaced/`. Keep these folders in a workbench backup. Imported archives and recovery data are excluded from the extension package. See [Release Channels](Release-Channels) for current availability.
 
 > **Delivery status — November 9, 2026:** Stable **0.12.3** and preview **0.15.6** are published and publicly verified. Both include the guided repository connection repair.
 

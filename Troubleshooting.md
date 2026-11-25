@@ -1,14 +1,14 @@
 # Troubleshooting
 
-## Plugin archives and “version already exists” — 0.15.8 pending
+## Plugin archives and “version already exists” — preview 0.15.8
 
-Preview 0.15.8 is in release checks; preview 0.15.7 remains the latest verified version. Once 0.15.8 is available, **Open a skill or plugin file** accepts `.plugin` and plugin ZIP archives containing `.claude-plugin/plugin.json` at the archive root. SkillJetty keeps the original bytes in `plugin-imports/` and edits the copied contents in `plugin-drafts/`.
+Preview **0.15.8** is published and catalog-verified. **Open a skill or plugin file** accepts `.plugin` and plugin ZIP archives containing `.claude-plugin/plugin.json` at the archive root. SkillJetty keeps the original bytes in `plugin-imports/` and edits the copied contents in `plugin-drafts/`.
 
 After editing, select **Export or upload this plugin**. For a reused version, choose **Replace this version on GitHub**. Bundle builds offer **Replace this version** beside the version field. This also permits a deliberately selected older version. Earlier packages and upload/review receipts are kept in `.skill-workbench/replaced/`; the repository keeps earlier content in Git history. Uploading still creates or updates a review branch and does not merge the pull request.
 
 Do not delete old packages or receipts to bypass a version error. Unsafe paths, links, oversized files, credential findings and unverified repository contents still stop sharing; version replacement does not bypass those checks. Check [Release Channels](Release-Channels) before assuming 0.15.8 is published or installed.
 
-> **Delivery status — November 22, 2026.** Public pre-release **0.15.7** includes plugin-folder handling and the nested-workbench connection fix. Stable is **0.12.3**.
+> **Delivery verified — November 25, 2026.** Public pre-release **0.15.8** includes plugin archives, explicit version replacement, plugin-folder handling and the nested-workbench connection fix. Stable is **0.12.3**.
 
 ## Open a plugin folder is missing
 

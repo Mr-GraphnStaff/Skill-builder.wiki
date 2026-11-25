@@ -1,6 +1,6 @@
 # Build and share a plugin
 
-## Plugin archives and version replacement — preview 0.15.8 pending
+## Plugin archives and version replacement — preview 0.15.8
 
 **Open a skill or plugin file** accepts Claude-format `.plugin` and plugin ZIP archives from third parties. The archive must contain `.claude-plugin/plugin.json` at its root. Original bytes and their hash are retained in `plugin-imports/`; the complete editable copy lives in `plugin-drafts/`. Unknown manifest metadata, commands, agents, hooks, connectors and binary assets are preserved. Opening a plugin does not execute its scripts.
 
@@ -8,7 +8,7 @@ After editing in VS Code, use **Export or upload this plugin** to export or shar
 
 Use **Replace this version on GitHub** for an unpacked/opened plugin, or the **Replace this version** checkbox when building a bundle, to reuse the selected version. An explicitly selected older version is also allowed. SkillJetty keeps previous local packages and their receipts under `.skill-workbench/replaced/`; ordinary Git history preserves previous repository content. The update goes to a review branch and still requires a pull request merge. File/path, credential, repository and concurrent-change guards continue to apply.
 
-These changes are in [release build 1206](https://dev.azure.com/DAF-TECH/SkillJetty/_build/results?buildId=1206). Check [Release Channels](Release-Channels) for confirmed availability; 0.15.7 remains the verified preview until publication completes.
+These changes are published in **0.15.8**, built in [1206](https://dev.azure.com/DAF-TECH/SkillJetty/_build/results?buildId=1206) and publicly verified by read-only [reconciliation 1207](https://dev.azure.com/DAF-TECH/SkillJetty/_build/results?buildId=1207). See [Release Channels](Release-Channels) for channel and installation distinctions.
 
 ## Open an existing Claude plugin folder
 
