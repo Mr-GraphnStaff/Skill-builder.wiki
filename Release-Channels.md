@@ -1,5 +1,11 @@
 # Release channels
 
+## November 26, 2026: plugin import preparation fix pending
+
+Opening a plugin archive in pre-release 0.15.8 unpacks a complete editable copy, but immediately opens plugin.json and can hide the repository preparation action. If this happens, return to **Your project** in the SkillJetty workbench, then choose **Export or upload this plugin** and **Submit to GitHub for review**. Use the already imported copy.
+
+A local 0.15.9 candidate keeps the unpacked plugin visible, shows its editable folder, and offers **Submit to GitHub for review** directly. It checks and packages the complete plugin before confirming the destination. **Edit plugin files** opens its folder and manifest explicitly. Candidate validation is in progress; 0.15.9 has not been published or installed for users. Existing archives and drafts are preserved.
+
 > **Delivery verified — November 25, 2026, 13:16:22 UTC.** The public catalog identifies **0.15.8** as validated pre-release and latest preview; stable remains **0.12.3**. The latest-only catalog query offers 0.15.8. The public package exactly matches the approved CI1206 artifact.
 
 

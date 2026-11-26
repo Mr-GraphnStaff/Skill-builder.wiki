@@ -1,5 +1,11 @@
 # Build and share a plugin
 
+## November 26, 2026: plugin import preparation fix pending
+
+Opening a plugin archive in pre-release 0.15.8 unpacks a complete editable copy, but immediately opens plugin.json and can hide the repository preparation action. If this happens, return to **Your project** in the SkillJetty workbench, then choose **Export or upload this plugin** and **Submit to GitHub for review**. Use the already imported copy.
+
+A local 0.15.9 candidate keeps the unpacked plugin visible, shows its editable folder, and offers **Submit to GitHub for review** directly. It checks and packages the complete plugin before confirming the destination. **Edit plugin files** opens its folder and manifest explicitly. Candidate validation is in progress; 0.15.9 has not been published or installed for users. Existing archives and drafts are preserved.
+
 ## Plugin archives and version replacement — preview 0.15.8
 
 **Open a skill or plugin file** accepts Claude-format `.plugin` and plugin ZIP archives from third parties. The archive must contain `.claude-plugin/plugin.json` at its root. Original bytes and their hash are retained in `plugin-imports/`; the complete editable copy lives in `plugin-drafts/`. Unknown manifest metadata, commands, agents, hooks, connectors and binary assets are preserved. Opening a plugin does not execute its scripts.
